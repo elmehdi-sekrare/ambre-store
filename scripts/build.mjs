@@ -129,8 +129,14 @@ for (const j of jobs) {
 const pages = [];
 const walk = (d, pre) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (f.isDirectory()) walk(path.join(d, f.name), pre + "/" + f.name); else if (f.name.endsWith(".html")) pages.push([path.join(d, f.name), pre + "/" + f.name.slice(0, -5)]); } };
 walk(path.join(SRC, "pages"), "");
+// colour photos (scripts/colour-photos.mjs): product pages get their other colours + the swap script
+const COLOURS = path.join(SRC, "colours");
+const colours = fs.existsSync(path.join(COLOURS, "colours.json")) ? JSON.parse(fs.readFileSync(path.join(COLOURS, "colours.json"), "utf8")) : {};
+if (fs.existsSync(COLOURS)) fs.cpSync(COLOURS, path.join(OUT, "colours"), { recursive: true, filter: (f) => !f.endsWith("colours.json") });
 for (const [src, route] of pages) {
-  const html = rewrite(fs.readFileSync(src, "utf8"), true);
+  let html = rewrite(fs.readFileSync(src, "utf8"), true);
+  const product = route.startsWith("/shoes/") && colours[route.slice(7)];
+  if (product) html = html.replace(/<\/body>(?![\s\S]*<\/body>)/, `<script>window.__AMBRE_COLOUR=${JSON.stringify(product).replace(/</g, "\\u003c")}</script><script src="/colours/swap.js" defer></script></body>`);
   const dest = route === "/index" ? path.join(OUT, "index.html") : route === "/404" ? path.join(OUT, "404.html") : path.join(OUT, route.slice(1), "index.html");
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.writeFileSync(dest, html);

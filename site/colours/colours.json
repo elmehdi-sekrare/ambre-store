@@ -1,0 +1,335 @@
+{
+ "cadence": {
+  "title": "Cadence",
+  "first": "Sky / Navy",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Plum / Peach": {
+    "side view": "/colours/cadence/cadence-plum.webp",
+    "on foot": "/colours/cadence/cadence-plum-wear.webp",
+    "from above": "/colours/cadence/cadence-plum-top.webp",
+    "heel": "/colours/cadence/cadence-plum-heel_1b086e20-b708-4c15-9f4d-4fa08da61e80.webp",
+    "sole": "/colours/cadence/cadence-plum-sole.webp"
+   }
+  }
+ },
+ "city-knit": {
+  "title": "City Knit",
+  "first": "Chalk / Tomato",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Charcoal": {
+    "side view": "/colours/city-knit/city-knit-charcoal.webp",
+    "on foot": "/colours/city-knit/city-knit-charcoal-wear.webp",
+    "from above": "/colours/city-knit/city-knit-charcoal-top.webp",
+    "heel": "/colours/city-knit/city-knit-charcoal-heel.webp",
+    "sole": "/colours/city-knit/city-knit-charcoal-sole.webp"
+   }
+  }
+ },
+ "commute": {
+  "title": "Commute",
+  "first": "Black / Reflect",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Olive / Reflect": {
+    "side view": "/colours/commute/commute-olive.webp",
+    "on foot": "/colours/commute/commute-olive-wear.webp",
+    "from above": "/colours/commute/commute-olive-top.webp",
+    "heel": "/colours/commute/commute-olive-heel.webp",
+    "sole": "/colours/commute/commute-olive-sole.webp"
+   }
+  }
+ },
+ "court-78": {
+  "title": "Court 78",
+  "first": "Cream / Forest",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Black / Chalk": {
+    "side view": "/colours/court-78/court-black-shoe.webp",
+    "on foot": "/colours/court-78/court-black-wear.webp",
+    "from above": "/colours/court-78/court-black-top.webp",
+    "heel": "/colours/court-78/court-black-heel.webp",
+    "sole": "/colours/court-78/court-black-sole.webp"
+   }
+  }
+ },
+ "daily-low": {
+  "title": "Daily Low",
+  "first": "Oat / Clay",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Navy / Sky": {
+    "side view": "/colours/daily-low/daily-low-navy.webp",
+    "on foot": "/colours/daily-low/daily-low-navy-wear.webp",
+    "from above": "/colours/daily-low/daily-low-navy-top.webp",
+    "heel": "/colours/daily-low/daily-low-navy-heel.webp",
+    "sole": "/colours/daily-low/daily-low-navy-sole.webp"
+   }
+  }
+ },
+ "loop": {
+  "title": "Loop",
+  "first": "Mist / Lilac",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Moss / Lime": {
+    "side view": "/colours/loop/loop-moss.webp",
+    "on foot": "/colours/loop/loop-moss-wear.webp",
+    "from above": "/colours/loop/loop-moss-top.webp",
+    "heel": "/colours/loop/loop-moss-heel.webp",
+    "sole": "/colours/loop/loop-moss-sole.webp"
+   }
+  }
+ },
+ "mini-daily": {
+  "title": "Mini Daily",
+  "first": "Sky / Lime",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Peach / Mint": {
+    "side view": "/colours/mini-daily/mini-peach.webp",
+    "on foot": "/colours/mini-daily/mini-peach-wear.webp",
+    "from above": "/colours/mini-daily/mini-peach-top.webp",
+    "heel": "/colours/mini-daily/mini-peach-heel.webp",
+    "sole": "/colours/mini-daily/mini-peach-sole.webp"
+   }
+  }
+ },
+ "plaza": {
+  "title": "Plaza",
+  "first": "Cream / Green",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Grey / Blue": {
+    "side view": "/colours/plaza/plaza-grey.webp",
+    "on foot": "/colours/plaza/plaza-grey-wear.webp",
+    "from above": "/colours/plaza/plaza-grey-top.webp",
+    "heel": "/colours/plaza/plaza-grey-heel.webp",
+    "sole": "/colours/plaza/plaza-grey-sole.webp"
+   }
+  }
+ },
+ "stride": {
+  "title": "Stride",
+  "first": "Blue / Lime",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Grey / Tomato": {
+    "side view": "/colours/stride/stride-grey.webp",
+    "on foot": "/colours/stride/stride-grey-wear.webp",
+    "from above": "/colours/stride/stride-grey-top.webp",
+    "heel": "/colours/stride/stride-grey-heel.webp",
+    "sole": "/colours/stride/stride-grey-sole.webp"
+   }
+  }
+ },
+ "studio": {
+  "title": "Studio",
+  "first": "White",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Black": {
+    "side view": "/colours/studio/studio-black.webp",
+    "on foot": "/colours/studio/studio-black-wear.webp",
+    "from above": "/colours/studio/studio-black-top.webp",
+    "heel": "/colours/studio/studio-black-heel.webp",
+    "sole": "/colours/studio/studio-black-sole_31f88a60-1ab5-450b-91fb-d56cf85a66d5.webp"
+   }
+  }
+ },
+ "suede-roamer": {
+  "title": "Roamer",
+  "first": "Tan",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Slate": {
+    "side view": "/colours/suede-roamer/roamer-slate.webp",
+    "on foot": "/colours/suede-roamer/roamer-slate-wear.webp",
+    "from above": "/colours/suede-roamer/roamer-slate-top.webp",
+    "heel": "/colours/suede-roamer/roamer-slate-heel.webp",
+    "sole": "/colours/suede-roamer/roamer-slate-sole.webp"
+   }
+  }
+ },
+ "tempo-lite": {
+  "title": "Tempo Lite",
+  "first": "Coral / White",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Mint / White": {
+    "side view": "/colours/tempo-lite/tempo-lite-mint.webp",
+    "on foot": "/colours/tempo-lite/tempo-lite-mint-wear.webp",
+    "from above": "/colours/tempo-lite/tempo-lite-mint-top.webp",
+    "heel": "/colours/tempo-lite/tempo-lite-mint-heel.webp",
+    "sole": "/colours/tempo-lite/tempo-lite-mint-sole.webp"
+   }
+  }
+ },
+ "tempo-max": {
+  "title": "Tempo Max",
+  "first": "Black / Lime",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "White / Cobalt": {
+    "side view": "/colours/tempo-max/tempo-max-white.webp",
+    "on foot": "/colours/tempo-max/tempo-max-white-wear.webp",
+    "from above": "/colours/tempo-max/tempo-max-white-top.webp",
+    "heel": "/colours/tempo-max/tempo-max-white-heel.webp",
+    "sole": "/colours/tempo-max/tempo-max-white-sole.webp"
+   }
+  }
+ },
+ "tempo": {
+  "title": "Tempo",
+  "first": "Lime",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Silver / Cobalt": {
+    "side view": "/colours/tempo/tempo-silver-shoe.webp",
+    "on foot": "/colours/tempo/tempo-silver-wear.webp",
+    "from above": "/colours/tempo/tempo-silver-top.webp",
+    "heel": "/colours/tempo/tempo-silver-heel.webp",
+    "sole": "/colours/tempo/tempo-silver-sole.webp"
+   }
+  }
+ },
+ "the-daily": {
+  "title": "The Daily",
+  "first": "Chalk / Sky",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Chalk / Tomato": {
+    "side view": "/colours/the-daily/daily-tomato-shoe.webp",
+    "on foot": "/colours/the-daily/daily-tomato-wear.webp",
+    "from above": "/colours/the-daily/daily-tomato-top.webp",
+    "heel": "/colours/the-daily/daily-tomato-heel.webp",
+    "sole": "/colours/the-daily/daily-tomato-sole.webp"
+   },
+   "Sage / Moss": {
+    "side view": "/colours/the-daily/daily-moss-shoe.webp",
+    "on foot": "/colours/the-daily/daily-moss-wear.webp",
+    "from above": "/colours/the-daily/daily-moss-top.webp",
+    "heel": "/colours/the-daily/daily-moss-heel.webp",
+    "sole": "/colours/the-daily/daily-moss-sole.webp"
+   },
+   "Ink / Lilac": {
+    "side view": "/colours/the-daily/daily-ink-shoe.webp",
+    "on foot": "/colours/the-daily/daily-ink-wear_bda43aac-d0de-4416-90e9-b759a946b798.webp",
+    "from above": "/colours/the-daily/daily-ink-top.webp",
+    "heel": "/colours/the-daily/daily-ink-heel.webp"
+   }
+  }
+ },
+ "weekender": {
+  "title": "Weekender",
+  "first": "Ecru",
+  "views": [
+   "side view",
+   "on foot",
+   "from above",
+   "heel",
+   "sole"
+  ],
+  "colours": {
+   "Sage": {
+    "side view": "/colours/weekender/weekender-sage.webp",
+    "on foot": "/colours/weekender/weekender-sage-wear_dcb42e73-1910-4902-9085-4f2bf0b3e114.webp",
+    "from above": "/colours/weekender/weekender-sage-top.webp",
+    "heel": "/colours/weekender/weekender-sage-heel.webp",
+    "sole": "/colours/weekender/weekender-sage-sole.webp"
+   }
+  }
+ }
+}

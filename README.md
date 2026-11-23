@@ -27,7 +27,7 @@ cart, size finder and help centre. Fully responsive, statically built, deployed 
 
 - **Animated product hero**: five models (Daily, Tempo, Ridge, Court 78, Float) with giant type, a size ruler, colour swatches, autoplay and prev/next controls.
 - **Shop with filters**: 8 categories (Everyday, Court, Slip-ons, Running, Trail, Sandals, Boots, Kids), filter panel, sorting and an empty state.
-- **25 product pages**: image gallery with thumbnails, colour and size variants, shipping info, "Made to wear" details and related products.
+- **25 product pages**: image gallery with thumbnails, colour and size variants (picking a colour shows that colour's photos), shipping info, "Made to wear" details and related products.
 - **Cart, prices and currencies** through the Shopify Storefront API.
 - **Size finder**: drag a slider to your foot length and get US / EU / UK sizes for every model.
 - **Help centre, factories, privacy and terms** pages.
@@ -119,9 +119,11 @@ Brand name, email, phone and links live in [`scripts/content.mjs`](scripts/conte
 ├── site/
 │   ├── pages/          pre-rendered HTML for every route
 │   ├── x/              scripts, styles, fonts, images and data used by the pages
+│   ├── colours/        photos of each shoe's other colours + swap.js (gallery follows the chosen colour)
 │   └── index.json      index of the files in site/x/
 ├── scripts/
 │   ├── build.mjs       static build → dist/
+│   ├── colour-photos.mjs  downloads the other colours' photos from Shopify into site/colours/
 │   ├── content.mjs     brand name, contact details, links
 │   └── serve.mjs       local preview server
 ├── docs/               README images
