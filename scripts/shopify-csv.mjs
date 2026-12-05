@@ -3,16 +3,18 @@
 // Writes shopify-products.csv (Shopify's product import format) for the 25 shoes that have a page on the
 // site. Titles, options, SKUs and stock come from the stored Shopify product list; descriptions come from
 // each product page; image URLs are the live site's own copies (dist/ paths on the live site: AMBRE_SITE_URL, default the first deploy).
+// Sizes are stored in US sizes: they become EU sizes (38–45, kids 27–34, see shopify.mjs).
 // Prices are stored in USD: they are converted to MAD with --rate (default 10) and rounded to 10 MAD.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { euSize, euSku } from "./shopify.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "site");
 const DIST = path.join(ROOT, "dist");
 const LIVE = (process.env.AMBRE_SITE_URL || "https://ambre-ecom-store.netlify.app").replace(/\/$/, "");
-const VENDOR = "Ambre";
+const VENDOR = "Ambre by El Mehdi";
 const rateArg = process.argv.indexOf("--rate");
 const RATE = rateArg > 0 ? Number(process.argv[rateArg + 1]) : 10;
 const toMad = (usd) => (Math.round((Number(usd) * RATE) / 10) * 10).toFixed(2);
@@ -97,9 +99,9 @@ for (const file of fs.readdirSync(path.join(SITE, "pages", "shoes")).sort()) {
     });
     if (v) {
       const sel = Object.fromEntries(v.selectedOptions.map((o) => [o.name, o.value]));
-      options.forEach((name, k) => { if (i === 0) r[`Option${k + 1} Name`] = name; r[`Option${k + 1} Value`] = sel[name]; });
+      options.forEach((name, k) => { if (i === 0) r[`Option${k + 1} Name`] = name; r[`Option${k + 1} Value`] = name === "Size" ? euSize(sel[name]) : sel[name]; });
       Object.assign(r, {
-        "Variant SKU": v.sku || "", "Variant Grams": String(grams * 2), "Variant Inventory Tracker": "shopify",
+        "Variant SKU": euSku(v.sku), "Variant Grams": String(grams * 2), "Variant Inventory Tracker": "shopify",
         "Variant Inventory Qty": String(v.quantityAvailable ?? 20), "Variant Inventory Policy": "deny", "Variant Fulfillment Service": "manual",
         "Variant Price": toMad(v.price.amount), "Variant Requires Shipping": "TRUE", "Variant Taxable": "TRUE",
         "Variant Image": colourIdx >= 0 ? sideOf(sel.Colour) : imgs[0].url, "Variant Weight Unit": "g",

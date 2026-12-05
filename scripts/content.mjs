@@ -10,6 +10,8 @@ export const ME = {
   phone: "07 00 21 42 82",
   tel: "tel:+212700214282",
   linkedin: "https://www.linkedin.com/in/el-mehdi-sekrare-77000629b",
+  portfolio: "https://portfolio.elmehdii.workers.dev/",
+  fullName: "El Mehdi Sekrare",
   city: "Mohammedia, Morocco",
 };
 
@@ -24,6 +26,16 @@ const BADGE_CSS = `<style data-ebm-badge>
 .ebm-badge:focus-visible{outline:2px solid #0b0b0c;outline-offset:2px}
 @media (max-width:809.98px){.ebm-badge{width:38px;height:38px;padding:8px;justify-content:center}.ebm-badge span{display:none}.ebm-badge svg{width:18px;height:18px}}
 @media print{.ebm-badge{display:none}}
+</style>`;
+
+// Credit line under the site footer, outside the Framer app (so Framer's re-renders never touch it)
+const CREDIT = `<div class="ebm-credit">Designed &amp; developed by <a href="${ME.portfolio}" target="_blank" rel="noopener" aria-label="El Mehdi Sekrare, portfolio (opens in a new tab)">${ME.fullName}</a></div>`;
+const CREDIT_CSS = `<style data-ebm-credit>
+.ebm-credit{box-sizing:border-box;width:100%;padding:18px 24px calc(18px + env(safe-area-inset-bottom,0px));text-align:center;background:#0f1011;color:rgba(255,255,255,.55);font:400 13px/1.5 "Instrument Sans","Inter","Inter Placeholder",system-ui,sans-serif;letter-spacing:.01em;border-top:1px solid rgba(255,255,255,.08);-webkit-font-smoothing:antialiased}
+.ebm-credit a{color:#fff;font-weight:500;text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.35);transition:text-decoration-color .2s ease}
+.ebm-credit a:hover{text-decoration-color:currentColor}
+.ebm-credit a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:2px}
+@media (max-width:809.98px){.ebm-credit{padding-bottom:calc(66px + env(safe-area-inset-bottom,0px))}}
 </style>`;
 
 const OLD_LINK = "https://visuvate.com/";
@@ -107,6 +119,6 @@ export function personalize(text, kind) {
     .replace(/((?:og:title|twitter:title)" content="[^"]*?)\bAmble\b/g, `$1${ME.brand}`)
     .replace(/(title:`[^`]*?)\bAmble\b/g, `$1${ME.brand}`)
     .replace(/\bAmble\b(?![-.\/])/g, ME.shortBrand);
-  if (kind === "html") text = text.replace("</head>", CSS + BADGE_CSS + "</head>").replace(/<\/body>(?![\s\S]*<\/body>)/, BADGE + "</body>");
+  if (kind === "html") text = text.replace("</head>", CSS + BADGE_CSS + CREDIT_CSS + "</head>").replace(/<\/body>(?![\s\S]*<\/body>)/, CREDIT + BADGE + "</body>");
   return text;
 }

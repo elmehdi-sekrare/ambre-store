@@ -7,6 +7,14 @@ import path from "node:path";
 /** Latest stable Storefront API version (Shopify releases one every quarter: 2027-01 is still a release candidate). */
 export const API_VERSION = "2026-10";
 
+/** US sizes of the stored product data → EU sizes in the Shopify store (adults 6–13 → 38–45, kids → EU kids). */
+const EU_SIZES = { 6: "38", 7: "39", 8: "40", 9: "41", 10: "42", 11: "43", 12: "44", 13: "45", "10C": "27", "11C": "28", "12C": "30", "13C": "31", "1Y": "32", "2Y": "33", "3Y": "34" };
+export const euSize = (us) => EU_SIZES[us] ?? us;
+/** SKUs end with the size: DAILY-CHALK-6 → DAILY-CHALK-38 */
+export const euSku = (sku) => (sku || "").replace(/-([0-9]+[CY]?)$/, (m, us) => `-${euSize(us)}`);
+/** selectedOptions with the Size option converted to EU */
+export const euOptions = (opts) => opts.map((o) => (o.name === "Size" ? { ...o, value: euSize(o.value) } : o));
+
 export function shopifyEnv(root) {
   const file = path.join(root, ".env");
   const vars = { ...process.env };

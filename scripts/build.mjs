@@ -21,7 +21,9 @@ const OUT = path.join(ROOT, "dist");
 const VARIANTS = path.join(SRC, "shopify", "variants.json");
 const SHOP = fs.existsSync(VARIANTS) ? shopifyEnv(ROOT) : null;
 if (fs.existsSync(VARIANTS) && !SHOP) throw new Error("Set SHOPIFY_STORE_DOMAIN and SHOPIFY_STOREFRONT_TOKEN (.env locally, Cloudflare → Settings → Build → Variables and secrets) or the cart can't reach the store");
-const SHOP_CONFIG = SHOP && { domain: SHOP.domain, token: SHOP.token, version: API_VERSION, country: "MA", ids: JSON.parse(fs.readFileSync(VARIANTS, "utf8")).ids };
+const VARIANT_DATA = SHOP && JSON.parse(fs.readFileSync(VARIANTS, "utf8"));
+if (SHOP && VARIANT_DATA.store !== SHOP.domain) throw new Error(`SHOPIFY_STORE_DOMAIN is ${SHOP.domain} but site/shopify/variants.json is for ${VARIANT_DATA.store}: update the variables, or run node scripts/shopify-variants.mjs`);
+const SHOP_CONFIG = SHOP && { domain: SHOP.domain, token: SHOP.token, version: API_VERSION, country: "MA", ids: VARIANT_DATA.ids };
 // The checkout button and "Buy now" of the cart code call window.ambreCheckout (scripts/shopify-browser.js) instead
 const CHECKOUT_PATCHES = [
   { file: "toplevel-deps.", start: "let c=async e=>{try{let e=[];for(let t=0;t<sessionStorage.length;t++){let n=sessionStorage.key(t);if(n?.startsWith(`fc_cart_attributes_`)", end: "console.error(`Error during checkout:`,e)}}", to: "let c=async e=>{await window.ambreCheckout()}" },

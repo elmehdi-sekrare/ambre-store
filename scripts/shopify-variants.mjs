@@ -2,14 +2,14 @@
 //
 // Needs SHOPIFY_STORE_DOMAIN and SHOPIFY_STOREFRONT_TOKEN (.env or environment). For every product page,
 // fetches the product by handle through the Storefront API and matches its variants to the stored product
-// data by SKU (fallback: same options). Writes site/shopify/variants.json:
+// data by SKU (fallback: same options; stored US sizes are converted to the store's EU sizes first). Writes site/shopify/variants.json:
 //   { store, apiVersion, ids: { "<old gid>": "<new gid>" }, products: { <handle>: { id, variants: [...] } } }
 // The build (scripts/build.mjs) swaps every old product/variant ID in the product data for the new one,
 // so "Add to bag" puts the Ambre store's variants in the cart.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { shopifyEnv, storefront, API_VERSION } from "./shopify.mjs";
+import { shopifyEnv, storefront, API_VERSION, euSku, euOptions } from "./shopify.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "site");
@@ -41,7 +41,7 @@ for (const file of fs.readdirSync(path.join(SITE, "pages", "shoes")).sort()) {
   out.ids[old.id] = product.id;
   const variants = [];
   for (const { node: ov } of old.variants.edges) {
-    const nv = (ov.sku && bySku.get(ov.sku)) || byOpts.get(optKey(ov.selectedOptions));
+    const nv = (ov.sku && bySku.get(euSku(ov.sku))) || byOpts.get(optKey(euOptions(ov.selectedOptions)));
     if (!nv) { problems.push(`${handle}: no variant for ${ov.sku || ov.title}`); continue; }
     out.ids[ov.id] = nv.id;
     variants.push({ id: nv.id, oldId: ov.id, sku: nv.sku, title: nv.title, price: nv.price.amount, currency: nv.price.currencyCode, available: nv.availableForSale });
