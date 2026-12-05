@@ -1,0 +1,3628 @@
+{
+ "store": "ambre-visumed.myshopify.com",
+ "apiVersion": "2026-10",
+ "ids": {
+  "gid://shopify/Product/9751449272559": "gid://shopify/Product/15600681582635",
+  "gid://shopify/ProductVariant/51262451712239": "gid://shopify/ProductVariant/68699394408491",
+  "gid://shopify/ProductVariant/51262451745007": "gid://shopify/ProductVariant/68699394441259",
+  "gid://shopify/ProductVariant/51262451777775": "gid://shopify/ProductVariant/68699394474027",
+  "gid://shopify/ProductVariant/51262451810543": "gid://shopify/ProductVariant/68699394506795",
+  "gid://shopify/ProductVariant/51262451843311": "gid://shopify/ProductVariant/68699394539563",
+  "gid://shopify/ProductVariant/51262451876079": "gid://shopify/ProductVariant/68699394572331",
+  "gid://shopify/ProductVariant/51262451908847": "gid://shopify/ProductVariant/68699394605099",
+  "gid://shopify/ProductVariant/51262451941615": "gid://shopify/ProductVariant/68699394637867",
+  "gid://shopify/ProductVariant/51262451974383": "gid://shopify/ProductVariant/68699394670635",
+  "gid://shopify/ProductVariant/51262452007151": "gid://shopify/ProductVariant/68699394703403",
+  "gid://shopify/ProductVariant/51262452039919": "gid://shopify/ProductVariant/68699394736171",
+  "gid://shopify/ProductVariant/51262452072687": "gid://shopify/ProductVariant/68699394768939",
+  "gid://shopify/ProductVariant/51262452105455": "gid://shopify/ProductVariant/68699394801707",
+  "gid://shopify/ProductVariant/51262452138223": "gid://shopify/ProductVariant/68699394834475",
+  "gid://shopify/ProductVariant/51262452170991": "gid://shopify/ProductVariant/68699394867243",
+  "gid://shopify/ProductVariant/51262452203759": "gid://shopify/ProductVariant/68699394900011",
+  "gid://shopify/Product/9751448879343": "gid://shopify/Product/15600681680939",
+  "gid://shopify/ProductVariant/51262447223023": "gid://shopify/ProductVariant/68699395817515",
+  "gid://shopify/ProductVariant/51262447255791": "gid://shopify/ProductVariant/68699395850283",
+  "gid://shopify/ProductVariant/51262447288559": "gid://shopify/ProductVariant/68699395883051",
+  "gid://shopify/ProductVariant/51262447321327": "gid://shopify/ProductVariant/68699395915819",
+  "gid://shopify/ProductVariant/51262447354095": "gid://shopify/ProductVariant/68699395948587",
+  "gid://shopify/ProductVariant/51262447386863": "gid://shopify/ProductVariant/68699395981355",
+  "gid://shopify/ProductVariant/51262447419631": "gid://shopify/ProductVariant/68699396014123",
+  "gid://shopify/ProductVariant/51262447452399": "gid://shopify/ProductVariant/68699396046891",
+  "gid://shopify/ProductVariant/51262447485167": "gid://shopify/ProductVariant/68699396079659",
+  "gid://shopify/ProductVariant/51262447517935": "gid://shopify/ProductVariant/68699396112427",
+  "gid://shopify/ProductVariant/51262447550703": "gid://shopify/ProductVariant/68699396145195",
+  "gid://shopify/ProductVariant/51262447583471": "gid://shopify/ProductVariant/68699396177963",
+  "gid://shopify/ProductVariant/51262447616239": "gid://shopify/ProductVariant/68699396210731",
+  "gid://shopify/ProductVariant/51262447649007": "gid://shopify/ProductVariant/68699396243499",
+  "gid://shopify/ProductVariant/51262447681775": "gid://shopify/ProductVariant/68699396276267",
+  "gid://shopify/ProductVariant/51262447714543": "gid://shopify/ProductVariant/68699396309035",
+  "gid://shopify/Product/9751448748271": "gid://shopify/Product/15600681746475",
+  "gid://shopify/ProductVariant/51262445388015": "gid://shopify/ProductVariant/68699396374571",
+  "gid://shopify/ProductVariant/51262445420783": "gid://shopify/ProductVariant/68699396407339",
+  "gid://shopify/ProductVariant/51262445453551": "gid://shopify/ProductVariant/68699396440107",
+  "gid://shopify/ProductVariant/51262445486319": "gid://shopify/ProductVariant/68699396472875",
+  "gid://shopify/ProductVariant/51262445519087": "gid://shopify/ProductVariant/68699396505643",
+  "gid://shopify/ProductVariant/51262445551855": "gid://shopify/ProductVariant/68699396538411",
+  "gid://shopify/ProductVariant/51262445584623": "gid://shopify/ProductVariant/68699396571179",
+  "gid://shopify/ProductVariant/51262445617391": "gid://shopify/ProductVariant/68699396603947",
+  "gid://shopify/ProductVariant/51262445650159": "gid://shopify/ProductVariant/68699396636715",
+  "gid://shopify/ProductVariant/51262445682927": "gid://shopify/ProductVariant/68699396669483",
+  "gid://shopify/ProductVariant/51262445715695": "gid://shopify/ProductVariant/68699396702251",
+  "gid://shopify/ProductVariant/51262445748463": "gid://shopify/ProductVariant/68699396735019",
+  "gid://shopify/ProductVariant/51262445781231": "gid://shopify/ProductVariant/68699396767787",
+  "gid://shopify/ProductVariant/51262445813999": "gid://shopify/ProductVariant/68699396800555",
+  "gid://shopify/ProductVariant/51262445846767": "gid://shopify/ProductVariant/68699396833323",
+  "gid://shopify/ProductVariant/51262445879535": "gid://shopify/ProductVariant/68699396866091",
+  "gid://shopify/Product/9751448551663": "gid://shopify/Product/15600681844779",
+  "gid://shopify/ProductVariant/51262443323631": "gid://shopify/ProductVariant/68699398635563",
+  "gid://shopify/ProductVariant/51262443356399": "gid://shopify/ProductVariant/68699398668331",
+  "gid://shopify/ProductVariant/51262443389167": "gid://shopify/ProductVariant/68699398701099",
+  "gid://shopify/ProductVariant/51262443421935": "gid://shopify/ProductVariant/68699398733867",
+  "gid://shopify/ProductVariant/51262443454703": "gid://shopify/ProductVariant/68699398766635",
+  "gid://shopify/ProductVariant/51262443487471": "gid://shopify/ProductVariant/68699398799403",
+  "gid://shopify/ProductVariant/51262443520239": "gid://shopify/ProductVariant/68699398832171",
+  "gid://shopify/ProductVariant/51262443553007": "gid://shopify/ProductVariant/68699398864939",
+  "gid://shopify/ProductVariant/51262443585775": "gid://shopify/ProductVariant/68699398897707",
+  "gid://shopify/ProductVariant/51262443618543": "gid://shopify/ProductVariant/68699398930475",
+  "gid://shopify/ProductVariant/51262443651311": "gid://shopify/ProductVariant/68699398963243",
+  "gid://shopify/ProductVariant/51262443684079": "gid://shopify/ProductVariant/68699398996011",
+  "gid://shopify/ProductVariant/51262443716847": "gid://shopify/ProductVariant/68699399028779",
+  "gid://shopify/ProductVariant/51262443749615": "gid://shopify/ProductVariant/68699399061547",
+  "gid://shopify/ProductVariant/51262443782383": "gid://shopify/ProductVariant/68699399094315",
+  "gid://shopify/ProductVariant/51262443815151": "gid://shopify/ProductVariant/68699399127083",
+  "gid://shopify/Product/9751448682735": "gid://shopify/Product/15600681910315",
+  "gid://shopify/ProductVariant/51262444601583": "gid://shopify/ProductVariant/68699399782443",
+  "gid://shopify/ProductVariant/51262444634351": "gid://shopify/ProductVariant/68699399815211",
+  "gid://shopify/ProductVariant/51262444667119": "gid://shopify/ProductVariant/68699399847979",
+  "gid://shopify/ProductVariant/51262444699887": "gid://shopify/ProductVariant/68699399880747",
+  "gid://shopify/ProductVariant/51262444732655": "gid://shopify/ProductVariant/68699399913515",
+  "gid://shopify/ProductVariant/51262444765423": "gid://shopify/ProductVariant/68699399946283",
+  "gid://shopify/ProductVariant/51262444798191": "gid://shopify/ProductVariant/68699399979051",
+  "gid://shopify/ProductVariant/51262444830959": "gid://shopify/ProductVariant/68699400011819",
+  "gid://shopify/ProductVariant/51262444863727": "gid://shopify/ProductVariant/68699400044587",
+  "gid://shopify/ProductVariant/51262444896495": "gid://shopify/ProductVariant/68699400077355",
+  "gid://shopify/ProductVariant/51262444929263": "gid://shopify/ProductVariant/68699400110123",
+  "gid://shopify/ProductVariant/51262444962031": "gid://shopify/ProductVariant/68699400142891",
+  "gid://shopify/ProductVariant/51262444994799": "gid://shopify/ProductVariant/68699400175659",
+  "gid://shopify/ProductVariant/51262445027567": "gid://shopify/ProductVariant/68699400208427",
+  "gid://shopify/ProductVariant/51262445060335": "gid://shopify/ProductVariant/68699400241195",
+  "gid://shopify/ProductVariant/51262445093103": "gid://shopify/ProductVariant/68699400273963",
+  "gid://shopify/Product/9751448715503": "gid://shopify/Product/15600682008619",
+  "gid://shopify/ProductVariant/51262445125871": "gid://shopify/ProductVariant/68699402436651",
+  "gid://shopify/ProductVariant/51262445158639": "gid://shopify/ProductVariant/68699402469419",
+  "gid://shopify/ProductVariant/51262445191407": "gid://shopify/ProductVariant/68699402502187",
+  "gid://shopify/ProductVariant/51262445224175": "gid://shopify/ProductVariant/68699402534955",
+  "gid://shopify/ProductVariant/51262445256943": "gid://shopify/ProductVariant/68699402567723",
+  "gid://shopify/ProductVariant/51262445289711": "gid://shopify/ProductVariant/68699402600491",
+  "gid://shopify/ProductVariant/51262445322479": "gid://shopify/ProductVariant/68699402633259",
+  "gid://shopify/ProductVariant/51262445355247": "gid://shopify/ProductVariant/68699402666027",
+  "gid://shopify/Product/9751448912111": "gid://shopify/Product/15600682074155",
+  "gid://shopify/ProductVariant/51262447747311": "gid://shopify/ProductVariant/68699402731563",
+  "gid://shopify/ProductVariant/51262447780079": "gid://shopify/ProductVariant/68699402764331",
+  "gid://shopify/ProductVariant/51262447812847": "gid://shopify/ProductVariant/68699402797099",
+  "gid://shopify/ProductVariant/51262447845615": "gid://shopify/ProductVariant/68699402829867",
+  "gid://shopify/ProductVariant/51262447878383": "gid://shopify/ProductVariant/68699402862635",
+  "gid://shopify/ProductVariant/51262447911151": "gid://shopify/ProductVariant/68699402895403",
+  "gid://shopify/ProductVariant/51262447943919": "gid://shopify/ProductVariant/68699402928171",
+  "gid://shopify/ProductVariant/51262447976687": "gid://shopify/ProductVariant/68699402960939",
+  "gid://shopify/Product/9751449075951": "gid://shopify/Product/15600682139691",
+  "gid://shopify/ProductVariant/51262449352943": "gid://shopify/ProductVariant/68699403026475",
+  "gid://shopify/ProductVariant/51262449385711": "gid://shopify/ProductVariant/68699403059243",
+  "gid://shopify/ProductVariant/51262449418479": "gid://shopify/ProductVariant/68699403092011",
+  "gid://shopify/ProductVariant/51262449451247": "gid://shopify/ProductVariant/68699403124779",
+  "gid://shopify/ProductVariant/51262449484015": "gid://shopify/ProductVariant/68699403157547",
+  "gid://shopify/ProductVariant/51262449516783": "gid://shopify/ProductVariant/68699403190315",
+  "gid://shopify/ProductVariant/51262449549551": "gid://shopify/ProductVariant/68699403223083",
+  "gid://shopify/ProductVariant/51262449582319": "gid://shopify/ProductVariant/68699403255851",
+  "gid://shopify/Product/9751448617199": "gid://shopify/Product/15600682237995",
+  "gid://shopify/ProductVariant/51262443880687": "gid://shopify/ProductVariant/68699404927019",
+  "gid://shopify/ProductVariant/51262443913455": "gid://shopify/ProductVariant/68699404959787",
+  "gid://shopify/ProductVariant/51262443946223": "gid://shopify/ProductVariant/68699404992555",
+  "gid://shopify/ProductVariant/51262443978991": "gid://shopify/ProductVariant/68699405025323",
+  "gid://shopify/ProductVariant/51262444011759": "gid://shopify/ProductVariant/68699405058091",
+  "gid://shopify/ProductVariant/51262444044527": "gid://shopify/ProductVariant/68699405090859",
+  "gid://shopify/ProductVariant/51262444077295": "gid://shopify/ProductVariant/68699405123627",
+  "gid://shopify/ProductVariant/51262444110063": "gid://shopify/ProductVariant/68699405156395",
+  "gid://shopify/Product/9751446618351": "gid://shopify/Product/15600682303531",
+  "gid://shopify/ProductVariant/51262435721455": "gid://shopify/ProductVariant/68699405221931",
+  "gid://shopify/ProductVariant/51262435754223": "gid://shopify/ProductVariant/68699405254699",
+  "gid://shopify/ProductVariant/51262435786991": "gid://shopify/ProductVariant/68699405287467",
+  "gid://shopify/ProductVariant/51262435819759": "gid://shopify/ProductVariant/68699405320235",
+  "gid://shopify/ProductVariant/51262435852527": "gid://shopify/ProductVariant/68699405353003",
+  "gid://shopify/ProductVariant/51262435885295": "gid://shopify/ProductVariant/68699405385771",
+  "gid://shopify/ProductVariant/51262435918063": "gid://shopify/ProductVariant/68699405418539",
+  "gid://shopify/ProductVariant/51262435950831": "gid://shopify/ProductVariant/68699405451307",
+  "gid://shopify/ProductVariant/51262435983599": "gid://shopify/ProductVariant/68699405484075",
+  "gid://shopify/ProductVariant/51262436016367": "gid://shopify/ProductVariant/68699405516843",
+  "gid://shopify/ProductVariant/51262436049135": "gid://shopify/ProductVariant/68699405549611",
+  "gid://shopify/ProductVariant/51262436081903": "gid://shopify/ProductVariant/68699405582379",
+  "gid://shopify/ProductVariant/51262436114671": "gid://shopify/ProductVariant/68699405615147",
+  "gid://shopify/ProductVariant/51262436147439": "gid://shopify/ProductVariant/68699405647915",
+  "gid://shopify/ProductVariant/51262436180207": "gid://shopify/ProductVariant/68699405680683",
+  "gid://shopify/ProductVariant/51262436212975": "gid://shopify/ProductVariant/68699405713451",
+  "gid://shopify/Product/9751448649967": "gid://shopify/Product/15600682369067",
+  "gid://shopify/ProductVariant/51262444142831": "gid://shopify/ProductVariant/68699407876139",
+  "gid://shopify/ProductVariant/51262444175599": "gid://shopify/ProductVariant/68699407908907",
+  "gid://shopify/ProductVariant/51262444208367": "gid://shopify/ProductVariant/68699407941675",
+  "gid://shopify/ProductVariant/51262444241135": "gid://shopify/ProductVariant/68699407974443",
+  "gid://shopify/ProductVariant/51262444273903": "gid://shopify/ProductVariant/68699408007211",
+  "gid://shopify/ProductVariant/51262444306671": "gid://shopify/ProductVariant/68699408039979",
+  "gid://shopify/ProductVariant/51262444339439": "gid://shopify/ProductVariant/68699408072747",
+  "gid://shopify/ProductVariant/51262444372207": "gid://shopify/ProductVariant/68699408105515",
+  "gid://shopify/ProductVariant/51262444404975": "gid://shopify/ProductVariant/68699408138283",
+  "gid://shopify/ProductVariant/51262444437743": "gid://shopify/ProductVariant/68699408171051",
+  "gid://shopify/ProductVariant/51262444470511": "gid://shopify/ProductVariant/68699408203819",
+  "gid://shopify/ProductVariant/51262444503279": "gid://shopify/ProductVariant/68699408236587",
+  "gid://shopify/ProductVariant/51262444536047": "gid://shopify/ProductVariant/68699408269355",
+  "gid://shopify/ProductVariant/51262444568815": "gid://shopify/ProductVariant/68699408302123",
+  "gid://shopify/Product/9751449043183": "gid://shopify/Product/15600682434603",
+  "gid://shopify/ProductVariant/51262449090799": "gid://shopify/ProductVariant/68699408367659",
+  "gid://shopify/ProductVariant/51262449123567": "gid://shopify/ProductVariant/68699408400427",
+  "gid://shopify/ProductVariant/51262449156335": "gid://shopify/ProductVariant/68699408433195",
+  "gid://shopify/ProductVariant/51262449189103": "gid://shopify/ProductVariant/68699408465963",
+  "gid://shopify/ProductVariant/51262449221871": "gid://shopify/ProductVariant/68699408498731",
+  "gid://shopify/ProductVariant/51262449254639": "gid://shopify/ProductVariant/68699408531499",
+  "gid://shopify/ProductVariant/51262449287407": "gid://shopify/ProductVariant/68699408564267",
+  "gid://shopify/ProductVariant/51262449320175": "gid://shopify/ProductVariant/68699408597035",
+  "gid://shopify/Product/9751448944879": "gid://shopify/Product/15600682500139",
+  "gid://shopify/ProductVariant/51262448009455": "gid://shopify/ProductVariant/68699408662571",
+  "gid://shopify/ProductVariant/51262448042223": "gid://shopify/ProductVariant/68699408695339",
+  "gid://shopify/ProductVariant/51262448074991": "gid://shopify/ProductVariant/68699408728107",
+  "gid://shopify/ProductVariant/51262448107759": "gid://shopify/ProductVariant/68699408760875",
+  "gid://shopify/ProductVariant/51262448140527": "gid://shopify/ProductVariant/68699408793643",
+  "gid://shopify/ProductVariant/51262448173295": "gid://shopify/ProductVariant/68699408826411",
+  "gid://shopify/ProductVariant/51262448206063": "gid://shopify/ProductVariant/68699408859179",
+  "gid://shopify/ProductVariant/51262448238831": "gid://shopify/ProductVariant/68699408891947",
+  "gid://shopify/ProductVariant/51262448271599": "gid://shopify/ProductVariant/68699408924715",
+  "gid://shopify/ProductVariant/51262448304367": "gid://shopify/ProductVariant/68699408957483",
+  "gid://shopify/ProductVariant/51262448337135": "gid://shopify/ProductVariant/68699408990251",
+  "gid://shopify/ProductVariant/51262448369903": "gid://shopify/ProductVariant/68699409023019",
+  "gid://shopify/ProductVariant/51262448402671": "gid://shopify/ProductVariant/68699409055787",
+  "gid://shopify/ProductVariant/51262448435439": "gid://shopify/ProductVariant/68699409088555",
+  "gid://shopify/ProductVariant/51262448468207": "gid://shopify/ProductVariant/68699409121323",
+  "gid://shopify/ProductVariant/51262448500975": "gid://shopify/ProductVariant/68699409154091",
+  "gid://shopify/Product/9751448518895": "gid://shopify/Product/15600682565675",
+  "gid://shopify/ProductVariant/51262443061487": "gid://shopify/ProductVariant/68699411054635",
+  "gid://shopify/ProductVariant/51262443094255": "gid://shopify/ProductVariant/68699411087403",
+  "gid://shopify/ProductVariant/51262443127023": "gid://shopify/ProductVariant/68699411120171",
+  "gid://shopify/ProductVariant/51262443159791": "gid://shopify/ProductVariant/68699411152939",
+  "gid://shopify/ProductVariant/51262443192559": "gid://shopify/ProductVariant/68699411185707",
+  "gid://shopify/ProductVariant/51262443225327": "gid://shopify/ProductVariant/68699411218475",
+  "gid://shopify/ProductVariant/51262443258095": "gid://shopify/ProductVariant/68699411251243",
+  "gid://shopify/ProductVariant/51262443290863": "gid://shopify/ProductVariant/68699411284011",
+  "gid://shopify/Product/9751449207023": "gid://shopify/Product/15600682598443",
+  "gid://shopify/ProductVariant/51262451187951": "gid://shopify/ProductVariant/68699411316779",
+  "gid://shopify/ProductVariant/51262451220719": "gid://shopify/ProductVariant/68699411349547",
+  "gid://shopify/ProductVariant/51262451253487": "gid://shopify/ProductVariant/68699411382315",
+  "gid://shopify/ProductVariant/51262451286255": "gid://shopify/ProductVariant/68699411415083",
+  "gid://shopify/ProductVariant/51262451319023": "gid://shopify/ProductVariant/68699411447851",
+  "gid://shopify/ProductVariant/51262451351791": "gid://shopify/ProductVariant/68699411480619",
+  "gid://shopify/ProductVariant/51262451384559": "gid://shopify/ProductVariant/68699411513387",
+  "gid://shopify/ProductVariant/51262451417327": "gid://shopify/ProductVariant/68699411546155",
+  "gid://shopify/Product/9751449174255": "gid://shopify/Product/15600682663979",
+  "gid://shopify/ProductVariant/51262450663663": "gid://shopify/ProductVariant/68699411611691",
+  "gid://shopify/ProductVariant/51262450696431": "gid://shopify/ProductVariant/68699411644459",
+  "gid://shopify/ProductVariant/51262450729199": "gid://shopify/ProductVariant/68699411677227",
+  "gid://shopify/ProductVariant/51262450761967": "gid://shopify/ProductVariant/68699411709995",
+  "gid://shopify/ProductVariant/51262450794735": "gid://shopify/ProductVariant/68699411742763",
+  "gid://shopify/ProductVariant/51262450827503": "gid://shopify/ProductVariant/68699411775531",
+  "gid://shopify/ProductVariant/51262450860271": "gid://shopify/ProductVariant/68699411808299",
+  "gid://shopify/ProductVariant/51262450893039": "gid://shopify/ProductVariant/68699411841067",
+  "gid://shopify/ProductVariant/51262450925807": "gid://shopify/ProductVariant/68699411873835",
+  "gid://shopify/ProductVariant/51262450958575": "gid://shopify/ProductVariant/68699411906603",
+  "gid://shopify/ProductVariant/51262450991343": "gid://shopify/ProductVariant/68699411939371",
+  "gid://shopify/ProductVariant/51262451024111": "gid://shopify/ProductVariant/68699411972139",
+  "gid://shopify/ProductVariant/51262451056879": "gid://shopify/ProductVariant/68699412004907",
+  "gid://shopify/ProductVariant/51262451089647": "gid://shopify/ProductVariant/68699412037675",
+  "gid://shopify/ProductVariant/51262451122415": "gid://shopify/ProductVariant/68699412070443",
+  "gid://shopify/ProductVariant/51262451155183": "gid://shopify/ProductVariant/68699412103211",
+  "gid://shopify/Product/9751449010415": "gid://shopify/Product/15600682729515",
+  "gid://shopify/ProductVariant/51262448566511": "gid://shopify/ProductVariant/68699414265899",
+  "gid://shopify/ProductVariant/51262448599279": "gid://shopify/ProductVariant/68699414298667",
+  "gid://shopify/ProductVariant/51262448632047": "gid://shopify/ProductVariant/68699414331435",
+  "gid://shopify/ProductVariant/51262448664815": "gid://shopify/ProductVariant/68699414364203",
+  "gid://shopify/ProductVariant/51262448697583": "gid://shopify/ProductVariant/68699414396971",
+  "gid://shopify/ProductVariant/51262448730351": "gid://shopify/ProductVariant/68699414429739",
+  "gid://shopify/ProductVariant/51262448763119": "gid://shopify/ProductVariant/68699414462507",
+  "gid://shopify/ProductVariant/51262448795887": "gid://shopify/ProductVariant/68699414495275",
+  "gid://shopify/ProductVariant/51262448828655": "gid://shopify/ProductVariant/68699414528043",
+  "gid://shopify/ProductVariant/51262448861423": "gid://shopify/ProductVariant/68699414560811",
+  "gid://shopify/ProductVariant/51262448894191": "gid://shopify/ProductVariant/68699414593579",
+  "gid://shopify/ProductVariant/51262448926959": "gid://shopify/ProductVariant/68699414626347",
+  "gid://shopify/ProductVariant/51262448959727": "gid://shopify/ProductVariant/68699414659115",
+  "gid://shopify/ProductVariant/51262448992495": "gid://shopify/ProductVariant/68699414691883",
+  "gid://shopify/ProductVariant/51262449025263": "gid://shopify/ProductVariant/68699414724651",
+  "gid://shopify/ProductVariant/51262449058031": "gid://shopify/ProductVariant/68699414757419",
+  "gid://shopify/Product/9751448846575": "gid://shopify/Product/15600682795051",
+  "gid://shopify/ProductVariant/51262446698735": "gid://shopify/ProductVariant/68699414822955",
+  "gid://shopify/ProductVariant/51262446731503": "gid://shopify/ProductVariant/68699414855723",
+  "gid://shopify/ProductVariant/51262446764271": "gid://shopify/ProductVariant/68699414888491",
+  "gid://shopify/ProductVariant/51262446797039": "gid://shopify/ProductVariant/68699414921259",
+  "gid://shopify/ProductVariant/51262446829807": "gid://shopify/ProductVariant/68699414954027",
+  "gid://shopify/ProductVariant/51262446862575": "gid://shopify/ProductVariant/68699414986795",
+  "gid://shopify/ProductVariant/51262446895343": "gid://shopify/ProductVariant/68699415019563",
+  "gid://shopify/ProductVariant/51262446928111": "gid://shopify/ProductVariant/68699415052331",
+  "gid://shopify/ProductVariant/51262446960879": "gid://shopify/ProductVariant/68699415085099",
+  "gid://shopify/ProductVariant/51262446993647": "gid://shopify/ProductVariant/68699415117867",
+  "gid://shopify/ProductVariant/51262447026415": "gid://shopify/ProductVariant/68699415150635",
+  "gid://shopify/ProductVariant/51262447059183": "gid://shopify/ProductVariant/68699415183403",
+  "gid://shopify/ProductVariant/51262447091951": "gid://shopify/ProductVariant/68699415216171",
+  "gid://shopify/ProductVariant/51262447124719": "gid://shopify/ProductVariant/68699415248939",
+  "gid://shopify/ProductVariant/51262447157487": "gid://shopify/ProductVariant/68699415281707",
+  "gid://shopify/ProductVariant/51262447190255": "gid://shopify/ProductVariant/68699415314475",
+  "gid://shopify/Product/9751449108719": "gid://shopify/Product/15600682860587",
+  "gid://shopify/ProductVariant/51262449615087": "gid://shopify/ProductVariant/68699415904299",
+  "gid://shopify/ProductVariant/51262449647855": "gid://shopify/ProductVariant/68699415937067",
+  "gid://shopify/ProductVariant/51262449680623": "gid://shopify/ProductVariant/68699415969835",
+  "gid://shopify/ProductVariant/51262449713391": "gid://shopify/ProductVariant/68699416002603",
+  "gid://shopify/ProductVariant/51262449746159": "gid://shopify/ProductVariant/68699416035371",
+  "gid://shopify/ProductVariant/51262449778927": "gid://shopify/ProductVariant/68699416068139",
+  "gid://shopify/ProductVariant/51262449811695": "gid://shopify/ProductVariant/68699416100907",
+  "gid://shopify/ProductVariant/51262449844463": "gid://shopify/ProductVariant/68699416133675",
+  "gid://shopify/ProductVariant/51262449877231": "gid://shopify/ProductVariant/68699416166443",
+  "gid://shopify/ProductVariant/51262449909999": "gid://shopify/ProductVariant/68699416199211",
+  "gid://shopify/ProductVariant/51262449942767": "gid://shopify/ProductVariant/68699416231979",
+  "gid://shopify/ProductVariant/51262449975535": "gid://shopify/ProductVariant/68699416264747",
+  "gid://shopify/ProductVariant/51262450008303": "gid://shopify/ProductVariant/68699416297515",
+  "gid://shopify/ProductVariant/51262450041071": "gid://shopify/ProductVariant/68699416330283",
+  "gid://shopify/ProductVariant/51262450073839": "gid://shopify/ProductVariant/68699416363051",
+  "gid://shopify/ProductVariant/51262450106607": "gid://shopify/ProductVariant/68699416395819",
+  "gid://shopify/Product/9751449141487": "gid://shopify/Product/15600682926123",
+  "gid://shopify/ProductVariant/51262450139375": "gid://shopify/ProductVariant/68699416461355",
+  "gid://shopify/ProductVariant/51262450172143": "gid://shopify/ProductVariant/68699416494123",
+  "gid://shopify/ProductVariant/51262450204911": "gid://shopify/ProductVariant/68699416526891",
+  "gid://shopify/ProductVariant/51262450237679": "gid://shopify/ProductVariant/68699416559659",
+  "gid://shopify/ProductVariant/51262450270447": "gid://shopify/ProductVariant/68699416592427",
+  "gid://shopify/ProductVariant/51262450303215": "gid://shopify/ProductVariant/68699416625195",
+  "gid://shopify/ProductVariant/51262450335983": "gid://shopify/ProductVariant/68699416657963",
+  "gid://shopify/ProductVariant/51262450368751": "gid://shopify/ProductVariant/68699416690731",
+  "gid://shopify/ProductVariant/51262450401519": "gid://shopify/ProductVariant/68699416723499",
+  "gid://shopify/ProductVariant/51262450434287": "gid://shopify/ProductVariant/68699416756267",
+  "gid://shopify/ProductVariant/51262450467055": "gid://shopify/ProductVariant/68699416789035",
+  "gid://shopify/ProductVariant/51262450499823": "gid://shopify/ProductVariant/68699416821803",
+  "gid://shopify/ProductVariant/51262450532591": "gid://shopify/ProductVariant/68699416854571",
+  "gid://shopify/ProductVariant/51262450565359": "gid://shopify/ProductVariant/68699416887339",
+  "gid://shopify/ProductVariant/51262450598127": "gid://shopify/ProductVariant/68699416920107",
+  "gid://shopify/ProductVariant/51262450630895": "gid://shopify/ProductVariant/68699416952875",
+  "gid://shopify/Product/9751449239791": "gid://shopify/Product/15600682991659",
+  "gid://shopify/ProductVariant/51262451450095": "gid://shopify/ProductVariant/68699418853419",
+  "gid://shopify/ProductVariant/51262451482863": "gid://shopify/ProductVariant/68699418886187",
+  "gid://shopify/ProductVariant/51262451515631": "gid://shopify/ProductVariant/68699418918955",
+  "gid://shopify/ProductVariant/51262451548399": "gid://shopify/ProductVariant/68699418951723",
+  "gid://shopify/ProductVariant/51262451581167": "gid://shopify/ProductVariant/68699418984491",
+  "gid://shopify/ProductVariant/51262451613935": "gid://shopify/ProductVariant/68699419017259",
+  "gid://shopify/ProductVariant/51262451646703": "gid://shopify/ProductVariant/68699419050027",
+  "gid://shopify/ProductVariant/51262451679471": "gid://shopify/ProductVariant/68699419082795",
+  "gid://shopify/Product/9751448486127": "gid://shopify/Product/15600683057195",
+  "gid://shopify/ProductVariant/51262442537199": "gid://shopify/ProductVariant/68699419148331",
+  "gid://shopify/ProductVariant/51262442569967": "gid://shopify/ProductVariant/68699419181099",
+  "gid://shopify/ProductVariant/51262442602735": "gid://shopify/ProductVariant/68699419213867",
+  "gid://shopify/ProductVariant/51262442635503": "gid://shopify/ProductVariant/68699419246635",
+  "gid://shopify/ProductVariant/51262442668271": "gid://shopify/ProductVariant/68699419279403",
+  "gid://shopify/ProductVariant/51262442701039": "gid://shopify/ProductVariant/68699419312171",
+  "gid://shopify/ProductVariant/51262442733807": "gid://shopify/ProductVariant/68699419344939",
+  "gid://shopify/ProductVariant/51262442766575": "gid://shopify/ProductVariant/68699419377707",
+  "gid://shopify/ProductVariant/51262442799343": "gid://shopify/ProductVariant/68699419410475",
+  "gid://shopify/ProductVariant/51262442832111": "gid://shopify/ProductVariant/68699419443243",
+  "gid://shopify/ProductVariant/51262442864879": "gid://shopify/ProductVariant/68699419476011",
+  "gid://shopify/ProductVariant/51262442897647": "gid://shopify/ProductVariant/68699419508779",
+  "gid://shopify/ProductVariant/51262442930415": "gid://shopify/ProductVariant/68699419541547",
+  "gid://shopify/ProductVariant/51262442963183": "gid://shopify/ProductVariant/68699419574315",
+  "gid://shopify/ProductVariant/51262442995951": "gid://shopify/ProductVariant/68699419607083",
+  "gid://shopify/ProductVariant/51262443028719": "gid://shopify/ProductVariant/68699419639851",
+  "gid://shopify/Product/9751446552815": "gid://shopify/Product/15600683122731",
+  "gid://shopify/ProductVariant/51262433493231": "gid://shopify/ProductVariant/68699420491819",
+  "gid://shopify/ProductVariant/51262433525999": "gid://shopify/ProductVariant/68699420524587",
+  "gid://shopify/ProductVariant/51262433558767": "gid://shopify/ProductVariant/68699420557355",
+  "gid://shopify/ProductVariant/51262433591535": "gid://shopify/ProductVariant/68699420590123",
+  "gid://shopify/ProductVariant/51262433624303": "gid://shopify/ProductVariant/68699420622891",
+  "gid://shopify/ProductVariant/51262433657071": "gid://shopify/ProductVariant/68699420655659",
+  "gid://shopify/ProductVariant/51262433689839": "gid://shopify/ProductVariant/68699420688427",
+  "gid://shopify/ProductVariant/51262433722607": "gid://shopify/ProductVariant/68699420721195",
+  "gid://shopify/ProductVariant/51262433755375": "gid://shopify/ProductVariant/68699420753963",
+  "gid://shopify/ProductVariant/51262433788143": "gid://shopify/ProductVariant/68699420786731",
+  "gid://shopify/ProductVariant/51262433820911": "gid://shopify/ProductVariant/68699420819499",
+  "gid://shopify/ProductVariant/51262433853679": "gid://shopify/ProductVariant/68699420852267",
+  "gid://shopify/ProductVariant/51262433886447": "gid://shopify/ProductVariant/68699420885035",
+  "gid://shopify/ProductVariant/51262433919215": "gid://shopify/ProductVariant/68699420917803",
+  "gid://shopify/ProductVariant/51262433951983": "gid://shopify/ProductVariant/68699420950571",
+  "gid://shopify/ProductVariant/51262433984751": "gid://shopify/ProductVariant/68699420983339",
+  "gid://shopify/ProductVariant/51262434017519": "gid://shopify/ProductVariant/68699421016107",
+  "gid://shopify/ProductVariant/51262434050287": "gid://shopify/ProductVariant/68699421048875",
+  "gid://shopify/ProductVariant/51262434083055": "gid://shopify/ProductVariant/68699421081643",
+  "gid://shopify/ProductVariant/51262434115823": "gid://shopify/ProductVariant/68699421114411",
+  "gid://shopify/ProductVariant/51262434148591": "gid://shopify/ProductVariant/68699421147179",
+  "gid://shopify/ProductVariant/51262434181359": "gid://shopify/ProductVariant/68699421179947",
+  "gid://shopify/ProductVariant/51262434214127": "gid://shopify/ProductVariant/68699421212715",
+  "gid://shopify/ProductVariant/51262434246895": "gid://shopify/ProductVariant/68699421245483",
+  "gid://shopify/ProductVariant/51262434279663": "gid://shopify/ProductVariant/68699421278251",
+  "gid://shopify/ProductVariant/51262434312431": "gid://shopify/ProductVariant/68699421311019",
+  "gid://shopify/ProductVariant/51262434345199": "gid://shopify/ProductVariant/68699421343787",
+  "gid://shopify/ProductVariant/51262434377967": "gid://shopify/ProductVariant/68699421376555",
+  "gid://shopify/ProductVariant/51262434410735": "gid://shopify/ProductVariant/68699421409323",
+  "gid://shopify/ProductVariant/51262434443503": "gid://shopify/ProductVariant/68699421442091",
+  "gid://shopify/ProductVariant/51262434476271": "gid://shopify/ProductVariant/68699421474859",
+  "gid://shopify/ProductVariant/51262434509039": "gid://shopify/ProductVariant/68699421507627",
+  "gid://shopify/Product/9751448813807": "gid://shopify/Product/15600683188267",
+  "gid://shopify/ProductVariant/51262446436591": "gid://shopify/ProductVariant/68699421573163",
+  "gid://shopify/ProductVariant/51262446469359": "gid://shopify/ProductVariant/68699421605931",
+  "gid://shopify/ProductVariant/51262446502127": "gid://shopify/ProductVariant/68699421638699",
+  "gid://shopify/ProductVariant/51262446534895": "gid://shopify/ProductVariant/68699421671467",
+  "gid://shopify/ProductVariant/51262446567663": "gid://shopify/ProductVariant/68699421704235",
+  "gid://shopify/ProductVariant/51262446600431": "gid://shopify/ProductVariant/68699421737003",
+  "gid://shopify/ProductVariant/51262446633199": "gid://shopify/ProductVariant/68699421769771",
+  "gid://shopify/ProductVariant/51262446665967": "gid://shopify/ProductVariant/68699421802539",
+  "gid://shopify/Product/9751448781039": "gid://shopify/Product/15600683253803",
+  "gid://shopify/ProductVariant/51262445912303": "gid://shopify/ProductVariant/68699423440939",
+  "gid://shopify/ProductVariant/51262445945071": "gid://shopify/ProductVariant/68699423473707",
+  "gid://shopify/ProductVariant/51262445977839": "gid://shopify/ProductVariant/68699423506475",
+  "gid://shopify/ProductVariant/51262446010607": "gid://shopify/ProductVariant/68699423539243",
+  "gid://shopify/ProductVariant/51262446043375": "gid://shopify/ProductVariant/68699423572011",
+  "gid://shopify/ProductVariant/51262446076143": "gid://shopify/ProductVariant/68699423604779",
+  "gid://shopify/ProductVariant/51262446108911": "gid://shopify/ProductVariant/68699423637547",
+  "gid://shopify/ProductVariant/51262446141679": "gid://shopify/ProductVariant/68699423670315",
+  "gid://shopify/ProductVariant/51262446174447": "gid://shopify/ProductVariant/68699423703083",
+  "gid://shopify/ProductVariant/51262446207215": "gid://shopify/ProductVariant/68699423735851",
+  "gid://shopify/ProductVariant/51262446239983": "gid://shopify/ProductVariant/68699423768619",
+  "gid://shopify/ProductVariant/51262446272751": "gid://shopify/ProductVariant/68699423801387",
+  "gid://shopify/ProductVariant/51262446305519": "gid://shopify/ProductVariant/68699423834155",
+  "gid://shopify/ProductVariant/51262446338287": "gid://shopify/ProductVariant/68699423866923",
+  "gid://shopify/ProductVariant/51262446371055": "gid://shopify/ProductVariant/68699423899691",
+  "gid://shopify/ProductVariant/51262446403823": "gid://shopify/ProductVariant/68699423932459"
+ },
+ "products": {
+  "cadence": {
+   "id": "gid://shopify/Product/15600681582635",
+   "oldId": "gid://shopify/Product/9751449272559",
+   "title": "Cadence",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699394408491",
+     "oldId": "gid://shopify/ProductVariant/51262451712239",
+     "sku": "CADENCE-SKY-6",
+     "title": "Sky · Navy / 6",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394441259",
+     "oldId": "gid://shopify/ProductVariant/51262451745007",
+     "sku": "CADENCE-SKY-7",
+     "title": "Sky · Navy / 7",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394474027",
+     "oldId": "gid://shopify/ProductVariant/51262451777775",
+     "sku": "CADENCE-SKY-8",
+     "title": "Sky · Navy / 8",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394506795",
+     "oldId": "gid://shopify/ProductVariant/51262451810543",
+     "sku": "CADENCE-SKY-9",
+     "title": "Sky · Navy / 9",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394539563",
+     "oldId": "gid://shopify/ProductVariant/51262451843311",
+     "sku": "CADENCE-SKY-10",
+     "title": "Sky · Navy / 10",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394572331",
+     "oldId": "gid://shopify/ProductVariant/51262451876079",
+     "sku": "CADENCE-SKY-11",
+     "title": "Sky · Navy / 11",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394605099",
+     "oldId": "gid://shopify/ProductVariant/51262451908847",
+     "sku": "CADENCE-SKY-12",
+     "title": "Sky · Navy / 12",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394637867",
+     "oldId": "gid://shopify/ProductVariant/51262451941615",
+     "sku": "CADENCE-SKY-13",
+     "title": "Sky · Navy / 13",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394670635",
+     "oldId": "gid://shopify/ProductVariant/51262451974383",
+     "sku": "CADENCE-PLUM-6",
+     "title": "Plum · Peach / 6",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394703403",
+     "oldId": "gid://shopify/ProductVariant/51262452007151",
+     "sku": "CADENCE-PLUM-7",
+     "title": "Plum · Peach / 7",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394736171",
+     "oldId": "gid://shopify/ProductVariant/51262452039919",
+     "sku": "CADENCE-PLUM-8",
+     "title": "Plum · Peach / 8",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394768939",
+     "oldId": "gid://shopify/ProductVariant/51262452072687",
+     "sku": "CADENCE-PLUM-9",
+     "title": "Plum · Peach / 9",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394801707",
+     "oldId": "gid://shopify/ProductVariant/51262452105455",
+     "sku": "CADENCE-PLUM-10",
+     "title": "Plum · Peach / 10",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394834475",
+     "oldId": "gid://shopify/ProductVariant/51262452138223",
+     "sku": "CADENCE-PLUM-11",
+     "title": "Plum · Peach / 11",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394867243",
+     "oldId": "gid://shopify/ProductVariant/51262452170991",
+     "sku": "CADENCE-PLUM-12",
+     "title": "Plum · Peach / 12",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699394900011",
+     "oldId": "gid://shopify/ProductVariant/51262452203759",
+     "sku": "CADENCE-PLUM-13",
+     "title": "Plum · Peach / 13",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "city-knit": {
+   "id": "gid://shopify/Product/15600681680939",
+   "oldId": "gid://shopify/Product/9751448879343",
+   "title": "City Knit",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699395817515",
+     "oldId": "gid://shopify/ProductVariant/51262447223023",
+     "sku": "CITY-KNIT-CHALK-6",
+     "title": "Chalk · Tomato / 6",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699395850283",
+     "oldId": "gid://shopify/ProductVariant/51262447255791",
+     "sku": "CITY-KNIT-CHALK-7",
+     "title": "Chalk · Tomato / 7",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699395883051",
+     "oldId": "gid://shopify/ProductVariant/51262447288559",
+     "sku": "CITY-KNIT-CHALK-8",
+     "title": "Chalk · Tomato / 8",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699395915819",
+     "oldId": "gid://shopify/ProductVariant/51262447321327",
+     "sku": "CITY-KNIT-CHALK-9",
+     "title": "Chalk · Tomato / 9",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699395948587",
+     "oldId": "gid://shopify/ProductVariant/51262447354095",
+     "sku": "CITY-KNIT-CHALK-10",
+     "title": "Chalk · Tomato / 10",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699395981355",
+     "oldId": "gid://shopify/ProductVariant/51262447386863",
+     "sku": "CITY-KNIT-CHALK-11",
+     "title": "Chalk · Tomato / 11",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396014123",
+     "oldId": "gid://shopify/ProductVariant/51262447419631",
+     "sku": "CITY-KNIT-CHALK-12",
+     "title": "Chalk · Tomato / 12",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396046891",
+     "oldId": "gid://shopify/ProductVariant/51262447452399",
+     "sku": "CITY-KNIT-CHALK-13",
+     "title": "Chalk · Tomato / 13",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396079659",
+     "oldId": "gid://shopify/ProductVariant/51262447485167",
+     "sku": "CITY-KNIT-CHARCOAL-6",
+     "title": "Charcoal / 6",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396112427",
+     "oldId": "gid://shopify/ProductVariant/51262447517935",
+     "sku": "CITY-KNIT-CHARCOAL-7",
+     "title": "Charcoal / 7",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396145195",
+     "oldId": "gid://shopify/ProductVariant/51262447550703",
+     "sku": "CITY-KNIT-CHARCOAL-8",
+     "title": "Charcoal / 8",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396177963",
+     "oldId": "gid://shopify/ProductVariant/51262447583471",
+     "sku": "CITY-KNIT-CHARCOAL-9",
+     "title": "Charcoal / 9",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396210731",
+     "oldId": "gid://shopify/ProductVariant/51262447616239",
+     "sku": "CITY-KNIT-CHARCOAL-10",
+     "title": "Charcoal / 10",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396243499",
+     "oldId": "gid://shopify/ProductVariant/51262447649007",
+     "sku": "CITY-KNIT-CHARCOAL-11",
+     "title": "Charcoal / 11",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396276267",
+     "oldId": "gid://shopify/ProductVariant/51262447681775",
+     "sku": "CITY-KNIT-CHARCOAL-12",
+     "title": "Charcoal / 12",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396309035",
+     "oldId": "gid://shopify/ProductVariant/51262447714543",
+     "sku": "CITY-KNIT-CHARCOAL-13",
+     "title": "Charcoal / 13",
+     "price": "1120.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "commute": {
+   "id": "gid://shopify/Product/15600681746475",
+   "oldId": "gid://shopify/Product/9751448748271",
+   "title": "Commute",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699396374571",
+     "oldId": "gid://shopify/ProductVariant/51262445388015",
+     "sku": "COMMUTE-BLACK-6",
+     "title": "Black · Reflect / 6",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396407339",
+     "oldId": "gid://shopify/ProductVariant/51262445420783",
+     "sku": "COMMUTE-BLACK-7",
+     "title": "Black · Reflect / 7",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396440107",
+     "oldId": "gid://shopify/ProductVariant/51262445453551",
+     "sku": "COMMUTE-BLACK-8",
+     "title": "Black · Reflect / 8",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396472875",
+     "oldId": "gid://shopify/ProductVariant/51262445486319",
+     "sku": "COMMUTE-BLACK-9",
+     "title": "Black · Reflect / 9",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396505643",
+     "oldId": "gid://shopify/ProductVariant/51262445519087",
+     "sku": "COMMUTE-BLACK-10",
+     "title": "Black · Reflect / 10",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396538411",
+     "oldId": "gid://shopify/ProductVariant/51262445551855",
+     "sku": "COMMUTE-BLACK-11",
+     "title": "Black · Reflect / 11",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396571179",
+     "oldId": "gid://shopify/ProductVariant/51262445584623",
+     "sku": "COMMUTE-BLACK-12",
+     "title": "Black · Reflect / 12",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396603947",
+     "oldId": "gid://shopify/ProductVariant/51262445617391",
+     "sku": "COMMUTE-BLACK-13",
+     "title": "Black · Reflect / 13",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396636715",
+     "oldId": "gid://shopify/ProductVariant/51262445650159",
+     "sku": "COMMUTE-OLIVE-6",
+     "title": "Olive · Reflect / 6",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396669483",
+     "oldId": "gid://shopify/ProductVariant/51262445682927",
+     "sku": "COMMUTE-OLIVE-7",
+     "title": "Olive · Reflect / 7",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396702251",
+     "oldId": "gid://shopify/ProductVariant/51262445715695",
+     "sku": "COMMUTE-OLIVE-8",
+     "title": "Olive · Reflect / 8",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396735019",
+     "oldId": "gid://shopify/ProductVariant/51262445748463",
+     "sku": "COMMUTE-OLIVE-9",
+     "title": "Olive · Reflect / 9",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396767787",
+     "oldId": "gid://shopify/ProductVariant/51262445781231",
+     "sku": "COMMUTE-OLIVE-10",
+     "title": "Olive · Reflect / 10",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396800555",
+     "oldId": "gid://shopify/ProductVariant/51262445813999",
+     "sku": "COMMUTE-OLIVE-11",
+     "title": "Olive · Reflect / 11",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396833323",
+     "oldId": "gid://shopify/ProductVariant/51262445846767",
+     "sku": "COMMUTE-OLIVE-12",
+     "title": "Olive · Reflect / 12",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699396866091",
+     "oldId": "gid://shopify/ProductVariant/51262445879535",
+     "sku": "COMMUTE-OLIVE-13",
+     "title": "Olive · Reflect / 13",
+     "price": "1240.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "court-78": {
+   "id": "gid://shopify/Product/15600681844779",
+   "oldId": "gid://shopify/Product/9751448551663",
+   "title": "Court 78",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699398635563",
+     "oldId": "gid://shopify/ProductVariant/51262443323631",
+     "sku": "COURT-CREAM-6",
+     "title": "Cream · Forest / 6",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398668331",
+     "oldId": "gid://shopify/ProductVariant/51262443356399",
+     "sku": "COURT-CREAM-7",
+     "title": "Cream · Forest / 7",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398701099",
+     "oldId": "gid://shopify/ProductVariant/51262443389167",
+     "sku": "COURT-CREAM-8",
+     "title": "Cream · Forest / 8",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398733867",
+     "oldId": "gid://shopify/ProductVariant/51262443421935",
+     "sku": "COURT-CREAM-9",
+     "title": "Cream · Forest / 9",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398766635",
+     "oldId": "gid://shopify/ProductVariant/51262443454703",
+     "sku": "COURT-CREAM-10",
+     "title": "Cream · Forest / 10",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398799403",
+     "oldId": "gid://shopify/ProductVariant/51262443487471",
+     "sku": "COURT-CREAM-11",
+     "title": "Cream · Forest / 11",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398832171",
+     "oldId": "gid://shopify/ProductVariant/51262443520239",
+     "sku": "COURT-CREAM-12",
+     "title": "Cream · Forest / 12",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398864939",
+     "oldId": "gid://shopify/ProductVariant/51262443553007",
+     "sku": "COURT-CREAM-13",
+     "title": "Cream · Forest / 13",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398897707",
+     "oldId": "gid://shopify/ProductVariant/51262443585775",
+     "sku": "COURT-BLACK-6",
+     "title": "Black · Chalk / 6",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398930475",
+     "oldId": "gid://shopify/ProductVariant/51262443618543",
+     "sku": "COURT-BLACK-7",
+     "title": "Black · Chalk / 7",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398963243",
+     "oldId": "gid://shopify/ProductVariant/51262443651311",
+     "sku": "COURT-BLACK-8",
+     "title": "Black · Chalk / 8",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699398996011",
+     "oldId": "gid://shopify/ProductVariant/51262443684079",
+     "sku": "COURT-BLACK-9",
+     "title": "Black · Chalk / 9",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399028779",
+     "oldId": "gid://shopify/ProductVariant/51262443716847",
+     "sku": "COURT-BLACK-10",
+     "title": "Black · Chalk / 10",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399061547",
+     "oldId": "gid://shopify/ProductVariant/51262443749615",
+     "sku": "COURT-BLACK-11",
+     "title": "Black · Chalk / 11",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399094315",
+     "oldId": "gid://shopify/ProductVariant/51262443782383",
+     "sku": "COURT-BLACK-12",
+     "title": "Black · Chalk / 12",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399127083",
+     "oldId": "gid://shopify/ProductVariant/51262443815151",
+     "sku": "COURT-BLACK-13",
+     "title": "Black · Chalk / 13",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "daily-low": {
+   "id": "gid://shopify/Product/15600681910315",
+   "oldId": "gid://shopify/Product/9751448682735",
+   "title": "Daily Low",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699399782443",
+     "oldId": "gid://shopify/ProductVariant/51262444601583",
+     "sku": "DAILY-LOW-OAT-6",
+     "title": "Oat · Clay / 6",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399815211",
+     "oldId": "gid://shopify/ProductVariant/51262444634351",
+     "sku": "DAILY-LOW-OAT-7",
+     "title": "Oat · Clay / 7",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399847979",
+     "oldId": "gid://shopify/ProductVariant/51262444667119",
+     "sku": "DAILY-LOW-OAT-8",
+     "title": "Oat · Clay / 8",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399880747",
+     "oldId": "gid://shopify/ProductVariant/51262444699887",
+     "sku": "DAILY-LOW-OAT-9",
+     "title": "Oat · Clay / 9",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399913515",
+     "oldId": "gid://shopify/ProductVariant/51262444732655",
+     "sku": "DAILY-LOW-OAT-10",
+     "title": "Oat · Clay / 10",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399946283",
+     "oldId": "gid://shopify/ProductVariant/51262444765423",
+     "sku": "DAILY-LOW-OAT-11",
+     "title": "Oat · Clay / 11",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699399979051",
+     "oldId": "gid://shopify/ProductVariant/51262444798191",
+     "sku": "DAILY-LOW-OAT-12",
+     "title": "Oat · Clay / 12",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400011819",
+     "oldId": "gid://shopify/ProductVariant/51262444830959",
+     "sku": "DAILY-LOW-OAT-13",
+     "title": "Oat · Clay / 13",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400044587",
+     "oldId": "gid://shopify/ProductVariant/51262444863727",
+     "sku": "DAILY-LOW-NAVY-6",
+     "title": "Navy · Sky / 6",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400077355",
+     "oldId": "gid://shopify/ProductVariant/51262444896495",
+     "sku": "DAILY-LOW-NAVY-7",
+     "title": "Navy · Sky / 7",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400110123",
+     "oldId": "gid://shopify/ProductVariant/51262444929263",
+     "sku": "DAILY-LOW-NAVY-8",
+     "title": "Navy · Sky / 8",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400142891",
+     "oldId": "gid://shopify/ProductVariant/51262444962031",
+     "sku": "DAILY-LOW-NAVY-9",
+     "title": "Navy · Sky / 9",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400175659",
+     "oldId": "gid://shopify/ProductVariant/51262444994799",
+     "sku": "DAILY-LOW-NAVY-10",
+     "title": "Navy · Sky / 10",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400208427",
+     "oldId": "gid://shopify/ProductVariant/51262445027567",
+     "sku": "DAILY-LOW-NAVY-11",
+     "title": "Navy · Sky / 11",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400241195",
+     "oldId": "gid://shopify/ProductVariant/51262445060335",
+     "sku": "DAILY-LOW-NAVY-12",
+     "title": "Navy · Sky / 12",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699400273963",
+     "oldId": "gid://shopify/ProductVariant/51262445093103",
+     "sku": "DAILY-LOW-NAVY-13",
+     "title": "Navy · Sky / 13",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "daily-mid": {
+   "id": "gid://shopify/Product/15600682008619",
+   "oldId": "gid://shopify/Product/9751448715503",
+   "title": "Daily Mid",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699402436651",
+     "oldId": "gid://shopify/ProductVariant/51262445125871",
+     "sku": "DAILY-MID-STONE-6",
+     "title": "Stone · Rust / 6",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402469419",
+     "oldId": "gid://shopify/ProductVariant/51262445158639",
+     "sku": "DAILY-MID-STONE-7",
+     "title": "Stone · Rust / 7",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402502187",
+     "oldId": "gid://shopify/ProductVariant/51262445191407",
+     "sku": "DAILY-MID-STONE-8",
+     "title": "Stone · Rust / 8",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402534955",
+     "oldId": "gid://shopify/ProductVariant/51262445224175",
+     "sku": "DAILY-MID-STONE-9",
+     "title": "Stone · Rust / 9",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402567723",
+     "oldId": "gid://shopify/ProductVariant/51262445256943",
+     "sku": "DAILY-MID-STONE-10",
+     "title": "Stone · Rust / 10",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402600491",
+     "oldId": "gid://shopify/ProductVariant/51262445289711",
+     "sku": "DAILY-MID-STONE-11",
+     "title": "Stone · Rust / 11",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402633259",
+     "oldId": "gid://shopify/ProductVariant/51262445322479",
+     "sku": "DAILY-MID-STONE-12",
+     "title": "Stone · Rust / 12",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402666027",
+     "oldId": "gid://shopify/ProductVariant/51262445355247",
+     "sku": "DAILY-MID-STONE-13",
+     "title": "Stone · Rust / 13",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "daily-trek": {
+   "id": "gid://shopify/Product/15600682074155",
+   "oldId": "gid://shopify/Product/9751448912111",
+   "title": "Daily Trek",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699402731563",
+     "oldId": "gid://shopify/ProductVariant/51262447747311",
+     "sku": "DAILY-TREK-BARK-6",
+     "title": "Bark · Orange / 6",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402764331",
+     "oldId": "gid://shopify/ProductVariant/51262447780079",
+     "sku": "DAILY-TREK-BARK-7",
+     "title": "Bark · Orange / 7",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402797099",
+     "oldId": "gid://shopify/ProductVariant/51262447812847",
+     "sku": "DAILY-TREK-BARK-8",
+     "title": "Bark · Orange / 8",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402829867",
+     "oldId": "gid://shopify/ProductVariant/51262447845615",
+     "sku": "DAILY-TREK-BARK-9",
+     "title": "Bark · Orange / 9",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402862635",
+     "oldId": "gid://shopify/ProductVariant/51262447878383",
+     "sku": "DAILY-TREK-BARK-10",
+     "title": "Bark · Orange / 10",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402895403",
+     "oldId": "gid://shopify/ProductVariant/51262447911151",
+     "sku": "DAILY-TREK-BARK-11",
+     "title": "Bark · Orange / 11",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402928171",
+     "oldId": "gid://shopify/ProductVariant/51262447943919",
+     "sku": "DAILY-TREK-BARK-12",
+     "title": "Bark · Orange / 12",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699402960939",
+     "oldId": "gid://shopify/ProductVariant/51262447976687",
+     "sku": "DAILY-TREK-BARK-13",
+     "title": "Bark · Orange / 13",
+     "price": "1320.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "daily-wool": {
+   "id": "gid://shopify/Product/15600682139691",
+   "oldId": "gid://shopify/Product/9751449075951",
+   "title": "Daily Wool",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699403026475",
+     "oldId": "gid://shopify/ProductVariant/51262449352943",
+     "sku": "DAILY-WOOL-HEATHER-6",
+     "title": "Heather · Navy / 6",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699403059243",
+     "oldId": "gid://shopify/ProductVariant/51262449385711",
+     "sku": "DAILY-WOOL-HEATHER-7",
+     "title": "Heather · Navy / 7",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699403092011",
+     "oldId": "gid://shopify/ProductVariant/51262449418479",
+     "sku": "DAILY-WOOL-HEATHER-8",
+     "title": "Heather · Navy / 8",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699403124779",
+     "oldId": "gid://shopify/ProductVariant/51262449451247",
+     "sku": "DAILY-WOOL-HEATHER-9",
+     "title": "Heather · Navy / 9",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699403157547",
+     "oldId": "gid://shopify/ProductVariant/51262449484015",
+     "sku": "DAILY-WOOL-HEATHER-10",
+     "title": "Heather · Navy / 10",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699403190315",
+     "oldId": "gid://shopify/ProductVariant/51262449516783",
+     "sku": "DAILY-WOOL-HEATHER-11",
+     "title": "Heather · Navy / 11",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699403223083",
+     "oldId": "gid://shopify/ProductVariant/51262449549551",
+     "sku": "DAILY-WOOL-HEATHER-12",
+     "title": "Heather · Navy / 12",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699403255851",
+     "oldId": "gid://shopify/ProductVariant/51262449582319",
+     "sku": "DAILY-WOOL-HEATHER-13",
+     "title": "Heather · Navy / 13",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "float": {
+   "id": "gid://shopify/Product/15600682237995",
+   "oldId": "gid://shopify/Product/9751448617199",
+   "title": "Float",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699404927019",
+     "oldId": "gid://shopify/ProductVariant/51262443880687",
+     "sku": "FLOAT-SKY-6",
+     "title": "Sky / 6",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699404959787",
+     "oldId": "gid://shopify/ProductVariant/51262443913455",
+     "sku": "FLOAT-SKY-7",
+     "title": "Sky / 7",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699404992555",
+     "oldId": "gid://shopify/ProductVariant/51262443946223",
+     "sku": "FLOAT-SKY-8",
+     "title": "Sky / 8",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405025323",
+     "oldId": "gid://shopify/ProductVariant/51262443978991",
+     "sku": "FLOAT-SKY-9",
+     "title": "Sky / 9",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405058091",
+     "oldId": "gid://shopify/ProductVariant/51262444011759",
+     "sku": "FLOAT-SKY-10",
+     "title": "Sky / 10",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405090859",
+     "oldId": "gid://shopify/ProductVariant/51262444044527",
+     "sku": "FLOAT-SKY-11",
+     "title": "Sky / 11",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405123627",
+     "oldId": "gid://shopify/ProductVariant/51262444077295",
+     "sku": "FLOAT-SKY-12",
+     "title": "Sky / 12",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405156395",
+     "oldId": "gid://shopify/ProductVariant/51262444110063",
+     "sku": "FLOAT-SKY-13",
+     "title": "Sky / 13",
+     "price": "880.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "loop": {
+   "id": "gid://shopify/Product/15600682303531",
+   "oldId": "gid://shopify/Product/9751446618351",
+   "title": "Loop",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699405221931",
+     "oldId": "gid://shopify/ProductVariant/51262435721455",
+     "sku": "LOOP-MIST-6",
+     "title": "Mist · Lilac / 6",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405254699",
+     "oldId": "gid://shopify/ProductVariant/51262435754223",
+     "sku": "LOOP-MIST-7",
+     "title": "Mist · Lilac / 7",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405287467",
+     "oldId": "gid://shopify/ProductVariant/51262435786991",
+     "sku": "LOOP-MIST-8",
+     "title": "Mist · Lilac / 8",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405320235",
+     "oldId": "gid://shopify/ProductVariant/51262435819759",
+     "sku": "LOOP-MIST-9",
+     "title": "Mist · Lilac / 9",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405353003",
+     "oldId": "gid://shopify/ProductVariant/51262435852527",
+     "sku": "LOOP-MIST-10",
+     "title": "Mist · Lilac / 10",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405385771",
+     "oldId": "gid://shopify/ProductVariant/51262435885295",
+     "sku": "LOOP-MIST-11",
+     "title": "Mist · Lilac / 11",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405418539",
+     "oldId": "gid://shopify/ProductVariant/51262435918063",
+     "sku": "LOOP-MIST-12",
+     "title": "Mist · Lilac / 12",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405451307",
+     "oldId": "gid://shopify/ProductVariant/51262435950831",
+     "sku": "LOOP-MIST-13",
+     "title": "Mist · Lilac / 13",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405484075",
+     "oldId": "gid://shopify/ProductVariant/51262435983599",
+     "sku": "LOOP-MOSS-6",
+     "title": "Moss · Lime / 6",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405516843",
+     "oldId": "gid://shopify/ProductVariant/51262436016367",
+     "sku": "LOOP-MOSS-7",
+     "title": "Moss · Lime / 7",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405549611",
+     "oldId": "gid://shopify/ProductVariant/51262436049135",
+     "sku": "LOOP-MOSS-8",
+     "title": "Moss · Lime / 8",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405582379",
+     "oldId": "gid://shopify/ProductVariant/51262436081903",
+     "sku": "LOOP-MOSS-9",
+     "title": "Moss · Lime / 9",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405615147",
+     "oldId": "gid://shopify/ProductVariant/51262436114671",
+     "sku": "LOOP-MOSS-10",
+     "title": "Moss · Lime / 10",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405647915",
+     "oldId": "gid://shopify/ProductVariant/51262436147439",
+     "sku": "LOOP-MOSS-11",
+     "title": "Moss · Lime / 11",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405680683",
+     "oldId": "gid://shopify/ProductVariant/51262436180207",
+     "sku": "LOOP-MOSS-12",
+     "title": "Moss · Lime / 12",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699405713451",
+     "oldId": "gid://shopify/ProductVariant/51262436212975",
+     "sku": "LOOP-MOSS-13",
+     "title": "Moss · Lime / 13",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "mini-daily": {
+   "id": "gid://shopify/Product/15600682369067",
+   "oldId": "gid://shopify/Product/9751448649967",
+   "title": "Mini Daily",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699407876139",
+     "oldId": "gid://shopify/ProductVariant/51262444142831",
+     "sku": "MINI-POP-10C",
+     "title": "Sky · Lime / 10C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699407908907",
+     "oldId": "gid://shopify/ProductVariant/51262444175599",
+     "sku": "MINI-POP-11C",
+     "title": "Sky · Lime / 11C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699407941675",
+     "oldId": "gid://shopify/ProductVariant/51262444208367",
+     "sku": "MINI-POP-12C",
+     "title": "Sky · Lime / 12C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699407974443",
+     "oldId": "gid://shopify/ProductVariant/51262444241135",
+     "sku": "MINI-POP-13C",
+     "title": "Sky · Lime / 13C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408007211",
+     "oldId": "gid://shopify/ProductVariant/51262444273903",
+     "sku": "MINI-POP-1Y",
+     "title": "Sky · Lime / 1Y",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408039979",
+     "oldId": "gid://shopify/ProductVariant/51262444306671",
+     "sku": "MINI-POP-2Y",
+     "title": "Sky · Lime / 2Y",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408072747",
+     "oldId": "gid://shopify/ProductVariant/51262444339439",
+     "sku": "MINI-POP-3Y",
+     "title": "Sky · Lime / 3Y",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408105515",
+     "oldId": "gid://shopify/ProductVariant/51262444372207",
+     "sku": "MINI-PEACH-10C",
+     "title": "Peach · Mint / 10C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408138283",
+     "oldId": "gid://shopify/ProductVariant/51262444404975",
+     "sku": "MINI-PEACH-11C",
+     "title": "Peach · Mint / 11C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408171051",
+     "oldId": "gid://shopify/ProductVariant/51262444437743",
+     "sku": "MINI-PEACH-12C",
+     "title": "Peach · Mint / 12C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408203819",
+     "oldId": "gid://shopify/ProductVariant/51262444470511",
+     "sku": "MINI-PEACH-13C",
+     "title": "Peach · Mint / 13C",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408236587",
+     "oldId": "gid://shopify/ProductVariant/51262444503279",
+     "sku": "MINI-PEACH-1Y",
+     "title": "Peach · Mint / 1Y",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408269355",
+     "oldId": "gid://shopify/ProductVariant/51262444536047",
+     "sku": "MINI-PEACH-2Y",
+     "title": "Peach · Mint / 2Y",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408302123",
+     "oldId": "gid://shopify/ProductVariant/51262444568815",
+     "sku": "MINI-PEACH-3Y",
+     "title": "Peach · Mint / 3Y",
+     "price": "640.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "pace": {
+   "id": "gid://shopify/Product/15600682434603",
+   "oldId": "gid://shopify/Product/9751449043183",
+   "title": "Pace",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699408367659",
+     "oldId": "gid://shopify/ProductVariant/51262449090799",
+     "sku": "PACE-SAND-6",
+     "title": "Sand · Coral / 6",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408400427",
+     "oldId": "gid://shopify/ProductVariant/51262449123567",
+     "sku": "PACE-SAND-7",
+     "title": "Sand · Coral / 7",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408433195",
+     "oldId": "gid://shopify/ProductVariant/51262449156335",
+     "sku": "PACE-SAND-8",
+     "title": "Sand · Coral / 8",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408465963",
+     "oldId": "gid://shopify/ProductVariant/51262449189103",
+     "sku": "PACE-SAND-9",
+     "title": "Sand · Coral / 9",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408498731",
+     "oldId": "gid://shopify/ProductVariant/51262449221871",
+     "sku": "PACE-SAND-10",
+     "title": "Sand · Coral / 10",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408531499",
+     "oldId": "gid://shopify/ProductVariant/51262449254639",
+     "sku": "PACE-SAND-11",
+     "title": "Sand · Coral / 11",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408564267",
+     "oldId": "gid://shopify/ProductVariant/51262449287407",
+     "sku": "PACE-SAND-12",
+     "title": "Sand · Coral / 12",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408597035",
+     "oldId": "gid://shopify/ProductVariant/51262449320175",
+     "sku": "PACE-SAND-13",
+     "title": "Sand · Coral / 13",
+     "price": "1160.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "plaza": {
+   "id": "gid://shopify/Product/15600682500139",
+   "oldId": "gid://shopify/Product/9751448944879",
+   "title": "Plaza",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699408662571",
+     "oldId": "gid://shopify/ProductVariant/51262448009455",
+     "sku": "PLAZA-CREAM-6",
+     "title": "Cream · Green / 6",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408695339",
+     "oldId": "gid://shopify/ProductVariant/51262448042223",
+     "sku": "PLAZA-CREAM-7",
+     "title": "Cream · Green / 7",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408728107",
+     "oldId": "gid://shopify/ProductVariant/51262448074991",
+     "sku": "PLAZA-CREAM-8",
+     "title": "Cream · Green / 8",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408760875",
+     "oldId": "gid://shopify/ProductVariant/51262448107759",
+     "sku": "PLAZA-CREAM-9",
+     "title": "Cream · Green / 9",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408793643",
+     "oldId": "gid://shopify/ProductVariant/51262448140527",
+     "sku": "PLAZA-CREAM-10",
+     "title": "Cream · Green / 10",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408826411",
+     "oldId": "gid://shopify/ProductVariant/51262448173295",
+     "sku": "PLAZA-CREAM-11",
+     "title": "Cream · Green / 11",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408859179",
+     "oldId": "gid://shopify/ProductVariant/51262448206063",
+     "sku": "PLAZA-CREAM-12",
+     "title": "Cream · Green / 12",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408891947",
+     "oldId": "gid://shopify/ProductVariant/51262448238831",
+     "sku": "PLAZA-CREAM-13",
+     "title": "Cream · Green / 13",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408924715",
+     "oldId": "gid://shopify/ProductVariant/51262448271599",
+     "sku": "PLAZA-GREY-6",
+     "title": "Grey · Blue / 6",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408957483",
+     "oldId": "gid://shopify/ProductVariant/51262448304367",
+     "sku": "PLAZA-GREY-7",
+     "title": "Grey · Blue / 7",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699408990251",
+     "oldId": "gid://shopify/ProductVariant/51262448337135",
+     "sku": "PLAZA-GREY-8",
+     "title": "Grey · Blue / 8",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699409023019",
+     "oldId": "gid://shopify/ProductVariant/51262448369903",
+     "sku": "PLAZA-GREY-9",
+     "title": "Grey · Blue / 9",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699409055787",
+     "oldId": "gid://shopify/ProductVariant/51262448402671",
+     "sku": "PLAZA-GREY-10",
+     "title": "Grey · Blue / 10",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699409088555",
+     "oldId": "gid://shopify/ProductVariant/51262448435439",
+     "sku": "PLAZA-GREY-11",
+     "title": "Grey · Blue / 11",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699409121323",
+     "oldId": "gid://shopify/ProductVariant/51262448468207",
+     "sku": "PLAZA-GREY-12",
+     "title": "Grey · Blue / 12",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699409154091",
+     "oldId": "gid://shopify/ProductVariant/51262448500975",
+     "sku": "PLAZA-GREY-13",
+     "title": "Grey · Blue / 13",
+     "price": "1260.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "ridge": {
+   "id": "gid://shopify/Product/15600682565675",
+   "oldId": "gid://shopify/Product/9751448518895",
+   "title": "Ridge",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699411054635",
+     "oldId": "gid://shopify/ProductVariant/51262443061487",
+     "sku": "RIDGE-OLIVE-6",
+     "title": "Olive · Sand / 6",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": false
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411087403",
+     "oldId": "gid://shopify/ProductVariant/51262443094255",
+     "sku": "RIDGE-OLIVE-7",
+     "title": "Olive · Sand / 7",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411120171",
+     "oldId": "gid://shopify/ProductVariant/51262443127023",
+     "sku": "RIDGE-OLIVE-8",
+     "title": "Olive · Sand / 8",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411152939",
+     "oldId": "gid://shopify/ProductVariant/51262443159791",
+     "sku": "RIDGE-OLIVE-9",
+     "title": "Olive · Sand / 9",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411185707",
+     "oldId": "gid://shopify/ProductVariant/51262443192559",
+     "sku": "RIDGE-OLIVE-10",
+     "title": "Olive · Sand / 10",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411218475",
+     "oldId": "gid://shopify/ProductVariant/51262443225327",
+     "sku": "RIDGE-OLIVE-11",
+     "title": "Olive · Sand / 11",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411251243",
+     "oldId": "gid://shopify/ProductVariant/51262443258095",
+     "sku": "RIDGE-OLIVE-12",
+     "title": "Olive · Sand / 12",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411284011",
+     "oldId": "gid://shopify/ProductVariant/51262443290863",
+     "sku": "RIDGE-OLIVE-13",
+     "title": "Olive · Sand / 13",
+     "price": "1580.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "stride-wide": {
+   "id": "gid://shopify/Product/15600682598443",
+   "oldId": "gid://shopify/Product/9751449207023",
+   "title": "Stride Wide",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699411316779",
+     "oldId": "gid://shopify/ProductVariant/51262451187951",
+     "sku": "STRIDE-WIDE-NAVY-6",
+     "title": "Navy / 6",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411349547",
+     "oldId": "gid://shopify/ProductVariant/51262451220719",
+     "sku": "STRIDE-WIDE-NAVY-7",
+     "title": "Navy / 7",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411382315",
+     "oldId": "gid://shopify/ProductVariant/51262451253487",
+     "sku": "STRIDE-WIDE-NAVY-8",
+     "title": "Navy / 8",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411415083",
+     "oldId": "gid://shopify/ProductVariant/51262451286255",
+     "sku": "STRIDE-WIDE-NAVY-9",
+     "title": "Navy / 9",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411447851",
+     "oldId": "gid://shopify/ProductVariant/51262451319023",
+     "sku": "STRIDE-WIDE-NAVY-10",
+     "title": "Navy / 10",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411480619",
+     "oldId": "gid://shopify/ProductVariant/51262451351791",
+     "sku": "STRIDE-WIDE-NAVY-11",
+     "title": "Navy / 11",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411513387",
+     "oldId": "gid://shopify/ProductVariant/51262451384559",
+     "sku": "STRIDE-WIDE-NAVY-12",
+     "title": "Navy / 12",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411546155",
+     "oldId": "gid://shopify/ProductVariant/51262451417327",
+     "sku": "STRIDE-WIDE-NAVY-13",
+     "title": "Navy / 13",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "stride": {
+   "id": "gid://shopify/Product/15600682663979",
+   "oldId": "gid://shopify/Product/9751449174255",
+   "title": "Stride",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699411611691",
+     "oldId": "gid://shopify/ProductVariant/51262450663663",
+     "sku": "STRIDE-BLUE-6",
+     "title": "Blue · Lime / 6",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411644459",
+     "oldId": "gid://shopify/ProductVariant/51262450696431",
+     "sku": "STRIDE-BLUE-7",
+     "title": "Blue · Lime / 7",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411677227",
+     "oldId": "gid://shopify/ProductVariant/51262450729199",
+     "sku": "STRIDE-BLUE-8",
+     "title": "Blue · Lime / 8",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411709995",
+     "oldId": "gid://shopify/ProductVariant/51262450761967",
+     "sku": "STRIDE-BLUE-9",
+     "title": "Blue · Lime / 9",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411742763",
+     "oldId": "gid://shopify/ProductVariant/51262450794735",
+     "sku": "STRIDE-BLUE-10",
+     "title": "Blue · Lime / 10",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411775531",
+     "oldId": "gid://shopify/ProductVariant/51262450827503",
+     "sku": "STRIDE-BLUE-11",
+     "title": "Blue · Lime / 11",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411808299",
+     "oldId": "gid://shopify/ProductVariant/51262450860271",
+     "sku": "STRIDE-BLUE-12",
+     "title": "Blue · Lime / 12",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411841067",
+     "oldId": "gid://shopify/ProductVariant/51262450893039",
+     "sku": "STRIDE-BLUE-13",
+     "title": "Blue · Lime / 13",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411873835",
+     "oldId": "gid://shopify/ProductVariant/51262450925807",
+     "sku": "STRIDE-GREY-6",
+     "title": "Grey · Tomato / 6",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411906603",
+     "oldId": "gid://shopify/ProductVariant/51262450958575",
+     "sku": "STRIDE-GREY-7",
+     "title": "Grey · Tomato / 7",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411939371",
+     "oldId": "gid://shopify/ProductVariant/51262450991343",
+     "sku": "STRIDE-GREY-8",
+     "title": "Grey · Tomato / 8",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699411972139",
+     "oldId": "gid://shopify/ProductVariant/51262451024111",
+     "sku": "STRIDE-GREY-9",
+     "title": "Grey · Tomato / 9",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699412004907",
+     "oldId": "gid://shopify/ProductVariant/51262451056879",
+     "sku": "STRIDE-GREY-10",
+     "title": "Grey · Tomato / 10",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699412037675",
+     "oldId": "gid://shopify/ProductVariant/51262451089647",
+     "sku": "STRIDE-GREY-11",
+     "title": "Grey · Tomato / 11",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699412070443",
+     "oldId": "gid://shopify/ProductVariant/51262451122415",
+     "sku": "STRIDE-GREY-12",
+     "title": "Grey · Tomato / 12",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699412103211",
+     "oldId": "gid://shopify/ProductVariant/51262451155183",
+     "sku": "STRIDE-GREY-13",
+     "title": "Grey · Tomato / 13",
+     "price": "1280.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "studio": {
+   "id": "gid://shopify/Product/15600682729515",
+   "oldId": "gid://shopify/Product/9751449010415",
+   "title": "Studio",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699414265899",
+     "oldId": "gid://shopify/ProductVariant/51262448566511",
+     "sku": "STUDIO-WHITE-6",
+     "title": "White / 6",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414298667",
+     "oldId": "gid://shopify/ProductVariant/51262448599279",
+     "sku": "STUDIO-WHITE-7",
+     "title": "White / 7",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414331435",
+     "oldId": "gid://shopify/ProductVariant/51262448632047",
+     "sku": "STUDIO-WHITE-8",
+     "title": "White / 8",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414364203",
+     "oldId": "gid://shopify/ProductVariant/51262448664815",
+     "sku": "STUDIO-WHITE-9",
+     "title": "White / 9",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414396971",
+     "oldId": "gid://shopify/ProductVariant/51262448697583",
+     "sku": "STUDIO-WHITE-10",
+     "title": "White / 10",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414429739",
+     "oldId": "gid://shopify/ProductVariant/51262448730351",
+     "sku": "STUDIO-WHITE-11",
+     "title": "White / 11",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414462507",
+     "oldId": "gid://shopify/ProductVariant/51262448763119",
+     "sku": "STUDIO-WHITE-12",
+     "title": "White / 12",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414495275",
+     "oldId": "gid://shopify/ProductVariant/51262448795887",
+     "sku": "STUDIO-WHITE-13",
+     "title": "White / 13",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414528043",
+     "oldId": "gid://shopify/ProductVariant/51262448828655",
+     "sku": "STUDIO-BLACK-6",
+     "title": "Black / 6",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414560811",
+     "oldId": "gid://shopify/ProductVariant/51262448861423",
+     "sku": "STUDIO-BLACK-7",
+     "title": "Black / 7",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414593579",
+     "oldId": "gid://shopify/ProductVariant/51262448894191",
+     "sku": "STUDIO-BLACK-8",
+     "title": "Black / 8",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414626347",
+     "oldId": "gid://shopify/ProductVariant/51262448926959",
+     "sku": "STUDIO-BLACK-9",
+     "title": "Black / 9",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414659115",
+     "oldId": "gid://shopify/ProductVariant/51262448959727",
+     "sku": "STUDIO-BLACK-10",
+     "title": "Black / 10",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414691883",
+     "oldId": "gid://shopify/ProductVariant/51262448992495",
+     "sku": "STUDIO-BLACK-11",
+     "title": "Black / 11",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414724651",
+     "oldId": "gid://shopify/ProductVariant/51262449025263",
+     "sku": "STUDIO-BLACK-12",
+     "title": "Black / 12",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414757419",
+     "oldId": "gid://shopify/ProductVariant/51262449058031",
+     "sku": "STUDIO-BLACK-13",
+     "title": "Black / 13",
+     "price": "1040.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "suede-roamer": {
+   "id": "gid://shopify/Product/15600682795051",
+   "oldId": "gid://shopify/Product/9751448846575",
+   "title": "Roamer",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699414822955",
+     "oldId": "gid://shopify/ProductVariant/51262446698735",
+     "sku": "ROAMER-TAN-6",
+     "title": "Tan / 6",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414855723",
+     "oldId": "gid://shopify/ProductVariant/51262446731503",
+     "sku": "ROAMER-TAN-7",
+     "title": "Tan / 7",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414888491",
+     "oldId": "gid://shopify/ProductVariant/51262446764271",
+     "sku": "ROAMER-TAN-8",
+     "title": "Tan / 8",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414921259",
+     "oldId": "gid://shopify/ProductVariant/51262446797039",
+     "sku": "ROAMER-TAN-9",
+     "title": "Tan / 9",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414954027",
+     "oldId": "gid://shopify/ProductVariant/51262446829807",
+     "sku": "ROAMER-TAN-10",
+     "title": "Tan / 10",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699414986795",
+     "oldId": "gid://shopify/ProductVariant/51262446862575",
+     "sku": "ROAMER-TAN-11",
+     "title": "Tan / 11",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415019563",
+     "oldId": "gid://shopify/ProductVariant/51262446895343",
+     "sku": "ROAMER-TAN-12",
+     "title": "Tan / 12",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415052331",
+     "oldId": "gid://shopify/ProductVariant/51262446928111",
+     "sku": "ROAMER-TAN-13",
+     "title": "Tan / 13",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415085099",
+     "oldId": "gid://shopify/ProductVariant/51262446960879",
+     "sku": "ROAMER-SLATE-6",
+     "title": "Slate / 6",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415117867",
+     "oldId": "gid://shopify/ProductVariant/51262446993647",
+     "sku": "ROAMER-SLATE-7",
+     "title": "Slate / 7",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415150635",
+     "oldId": "gid://shopify/ProductVariant/51262447026415",
+     "sku": "ROAMER-SLATE-8",
+     "title": "Slate / 8",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415183403",
+     "oldId": "gid://shopify/ProductVariant/51262447059183",
+     "sku": "ROAMER-SLATE-9",
+     "title": "Slate / 9",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415216171",
+     "oldId": "gid://shopify/ProductVariant/51262447091951",
+     "sku": "ROAMER-SLATE-10",
+     "title": "Slate / 10",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415248939",
+     "oldId": "gid://shopify/ProductVariant/51262447124719",
+     "sku": "ROAMER-SLATE-11",
+     "title": "Slate / 11",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415281707",
+     "oldId": "gid://shopify/ProductVariant/51262447157487",
+     "sku": "ROAMER-SLATE-12",
+     "title": "Slate / 12",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415314475",
+     "oldId": "gid://shopify/ProductVariant/51262447190255",
+     "sku": "ROAMER-SLATE-13",
+     "title": "Slate / 13",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "tempo-lite": {
+   "id": "gid://shopify/Product/15600682860587",
+   "oldId": "gid://shopify/Product/9751449108719",
+   "title": "Tempo Lite",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699415904299",
+     "oldId": "gid://shopify/ProductVariant/51262449615087",
+     "sku": "TEMPO-LITE-CORAL-6",
+     "title": "Coral · White / 6",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415937067",
+     "oldId": "gid://shopify/ProductVariant/51262449647855",
+     "sku": "TEMPO-LITE-CORAL-7",
+     "title": "Coral · White / 7",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699415969835",
+     "oldId": "gid://shopify/ProductVariant/51262449680623",
+     "sku": "TEMPO-LITE-CORAL-8",
+     "title": "Coral · White / 8",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416002603",
+     "oldId": "gid://shopify/ProductVariant/51262449713391",
+     "sku": "TEMPO-LITE-CORAL-9",
+     "title": "Coral · White / 9",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416035371",
+     "oldId": "gid://shopify/ProductVariant/51262449746159",
+     "sku": "TEMPO-LITE-CORAL-10",
+     "title": "Coral · White / 10",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416068139",
+     "oldId": "gid://shopify/ProductVariant/51262449778927",
+     "sku": "TEMPO-LITE-CORAL-11",
+     "title": "Coral · White / 11",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416100907",
+     "oldId": "gid://shopify/ProductVariant/51262449811695",
+     "sku": "TEMPO-LITE-CORAL-12",
+     "title": "Coral · White / 12",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416133675",
+     "oldId": "gid://shopify/ProductVariant/51262449844463",
+     "sku": "TEMPO-LITE-CORAL-13",
+     "title": "Coral · White / 13",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416166443",
+     "oldId": "gid://shopify/ProductVariant/51262449877231",
+     "sku": "TEMPO-LITE-MINT-6",
+     "title": "Mint · White / 6",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416199211",
+     "oldId": "gid://shopify/ProductVariant/51262449909999",
+     "sku": "TEMPO-LITE-MINT-7",
+     "title": "Mint · White / 7",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416231979",
+     "oldId": "gid://shopify/ProductVariant/51262449942767",
+     "sku": "TEMPO-LITE-MINT-8",
+     "title": "Mint · White / 8",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416264747",
+     "oldId": "gid://shopify/ProductVariant/51262449975535",
+     "sku": "TEMPO-LITE-MINT-9",
+     "title": "Mint · White / 9",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416297515",
+     "oldId": "gid://shopify/ProductVariant/51262450008303",
+     "sku": "TEMPO-LITE-MINT-10",
+     "title": "Mint · White / 10",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416330283",
+     "oldId": "gid://shopify/ProductVariant/51262450041071",
+     "sku": "TEMPO-LITE-MINT-11",
+     "title": "Mint · White / 11",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416363051",
+     "oldId": "gid://shopify/ProductVariant/51262450073839",
+     "sku": "TEMPO-LITE-MINT-12",
+     "title": "Mint · White / 12",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416395819",
+     "oldId": "gid://shopify/ProductVariant/51262450106607",
+     "sku": "TEMPO-LITE-MINT-13",
+     "title": "Mint · White / 13",
+     "price": "1380.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "tempo-max": {
+   "id": "gid://shopify/Product/15600682926123",
+   "oldId": "gid://shopify/Product/9751449141487",
+   "title": "Tempo Max",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699416461355",
+     "oldId": "gid://shopify/ProductVariant/51262450139375",
+     "sku": "TEMPO-MAX-BLACK-6",
+     "title": "Black · Lime / 6",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416494123",
+     "oldId": "gid://shopify/ProductVariant/51262450172143",
+     "sku": "TEMPO-MAX-BLACK-7",
+     "title": "Black · Lime / 7",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416526891",
+     "oldId": "gid://shopify/ProductVariant/51262450204911",
+     "sku": "TEMPO-MAX-BLACK-8",
+     "title": "Black · Lime / 8",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416559659",
+     "oldId": "gid://shopify/ProductVariant/51262450237679",
+     "sku": "TEMPO-MAX-BLACK-9",
+     "title": "Black · Lime / 9",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416592427",
+     "oldId": "gid://shopify/ProductVariant/51262450270447",
+     "sku": "TEMPO-MAX-BLACK-10",
+     "title": "Black · Lime / 10",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416625195",
+     "oldId": "gid://shopify/ProductVariant/51262450303215",
+     "sku": "TEMPO-MAX-BLACK-11",
+     "title": "Black · Lime / 11",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416657963",
+     "oldId": "gid://shopify/ProductVariant/51262450335983",
+     "sku": "TEMPO-MAX-BLACK-12",
+     "title": "Black · Lime / 12",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416690731",
+     "oldId": "gid://shopify/ProductVariant/51262450368751",
+     "sku": "TEMPO-MAX-BLACK-13",
+     "title": "Black · Lime / 13",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416723499",
+     "oldId": "gid://shopify/ProductVariant/51262450401519",
+     "sku": "TEMPO-MAX-WHITE-6",
+     "title": "White · Cobalt / 6",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416756267",
+     "oldId": "gid://shopify/ProductVariant/51262450434287",
+     "sku": "TEMPO-MAX-WHITE-7",
+     "title": "White · Cobalt / 7",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416789035",
+     "oldId": "gid://shopify/ProductVariant/51262450467055",
+     "sku": "TEMPO-MAX-WHITE-8",
+     "title": "White · Cobalt / 8",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416821803",
+     "oldId": "gid://shopify/ProductVariant/51262450499823",
+     "sku": "TEMPO-MAX-WHITE-9",
+     "title": "White · Cobalt / 9",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416854571",
+     "oldId": "gid://shopify/ProductVariant/51262450532591",
+     "sku": "TEMPO-MAX-WHITE-10",
+     "title": "White · Cobalt / 10",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416887339",
+     "oldId": "gid://shopify/ProductVariant/51262450565359",
+     "sku": "TEMPO-MAX-WHITE-11",
+     "title": "White · Cobalt / 11",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416920107",
+     "oldId": "gid://shopify/ProductVariant/51262450598127",
+     "sku": "TEMPO-MAX-WHITE-12",
+     "title": "White · Cobalt / 12",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699416952875",
+     "oldId": "gid://shopify/ProductVariant/51262450630895",
+     "sku": "TEMPO-MAX-WHITE-13",
+     "title": "White · Cobalt / 13",
+     "price": "1680.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "tempo-tr": {
+   "id": "gid://shopify/Product/15600682991659",
+   "oldId": "gid://shopify/Product/9751449239791",
+   "title": "Tempo Track",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699418853419",
+     "oldId": "gid://shopify/ProductVariant/51262451450095",
+     "sku": "TEMPO-TR-VOLT-6",
+     "title": "Volt · Black / 6",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699418886187",
+     "oldId": "gid://shopify/ProductVariant/51262451482863",
+     "sku": "TEMPO-TR-VOLT-7",
+     "title": "Volt · Black / 7",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699418918955",
+     "oldId": "gid://shopify/ProductVariant/51262451515631",
+     "sku": "TEMPO-TR-VOLT-8",
+     "title": "Volt · Black / 8",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699418951723",
+     "oldId": "gid://shopify/ProductVariant/51262451548399",
+     "sku": "TEMPO-TR-VOLT-9",
+     "title": "Volt · Black / 9",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699418984491",
+     "oldId": "gid://shopify/ProductVariant/51262451581167",
+     "sku": "TEMPO-TR-VOLT-10",
+     "title": "Volt · Black / 10",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419017259",
+     "oldId": "gid://shopify/ProductVariant/51262451613935",
+     "sku": "TEMPO-TR-VOLT-11",
+     "title": "Volt · Black / 11",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419050027",
+     "oldId": "gid://shopify/ProductVariant/51262451646703",
+     "sku": "TEMPO-TR-VOLT-12",
+     "title": "Volt · Black / 12",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419082795",
+     "oldId": "gid://shopify/ProductVariant/51262451679471",
+     "sku": "TEMPO-TR-VOLT-13",
+     "title": "Volt · Black / 13",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "tempo": {
+   "id": "gid://shopify/Product/15600683057195",
+   "oldId": "gid://shopify/Product/9751448486127",
+   "title": "Tempo",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699419148331",
+     "oldId": "gid://shopify/ProductVariant/51262442537199",
+     "sku": "TEMPO-LIME-6",
+     "title": "Lime / 6",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419181099",
+     "oldId": "gid://shopify/ProductVariant/51262442569967",
+     "sku": "TEMPO-LIME-7",
+     "title": "Lime / 7",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419213867",
+     "oldId": "gid://shopify/ProductVariant/51262442602735",
+     "sku": "TEMPO-LIME-8",
+     "title": "Lime / 8",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419246635",
+     "oldId": "gid://shopify/ProductVariant/51262442635503",
+     "sku": "TEMPO-LIME-9",
+     "title": "Lime / 9",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419279403",
+     "oldId": "gid://shopify/ProductVariant/51262442668271",
+     "sku": "TEMPO-LIME-10",
+     "title": "Lime / 10",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419312171",
+     "oldId": "gid://shopify/ProductVariant/51262442701039",
+     "sku": "TEMPO-LIME-11",
+     "title": "Lime / 11",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419344939",
+     "oldId": "gid://shopify/ProductVariant/51262442733807",
+     "sku": "TEMPO-LIME-12",
+     "title": "Lime / 12",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419377707",
+     "oldId": "gid://shopify/ProductVariant/51262442766575",
+     "sku": "TEMPO-LIME-13",
+     "title": "Lime / 13",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419410475",
+     "oldId": "gid://shopify/ProductVariant/51262442799343",
+     "sku": "TEMPO-SILVER-6",
+     "title": "Silver · Cobalt / 6",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419443243",
+     "oldId": "gid://shopify/ProductVariant/51262442832111",
+     "sku": "TEMPO-SILVER-7",
+     "title": "Silver · Cobalt / 7",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419476011",
+     "oldId": "gid://shopify/ProductVariant/51262442864879",
+     "sku": "TEMPO-SILVER-8",
+     "title": "Silver · Cobalt / 8",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419508779",
+     "oldId": "gid://shopify/ProductVariant/51262442897647",
+     "sku": "TEMPO-SILVER-9",
+     "title": "Silver · Cobalt / 9",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419541547",
+     "oldId": "gid://shopify/ProductVariant/51262442930415",
+     "sku": "TEMPO-SILVER-10",
+     "title": "Silver · Cobalt / 10",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419574315",
+     "oldId": "gid://shopify/ProductVariant/51262442963183",
+     "sku": "TEMPO-SILVER-11",
+     "title": "Silver · Cobalt / 11",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419607083",
+     "oldId": "gid://shopify/ProductVariant/51262442995951",
+     "sku": "TEMPO-SILVER-12",
+     "title": "Silver · Cobalt / 12",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699419639851",
+     "oldId": "gid://shopify/ProductVariant/51262443028719",
+     "sku": "TEMPO-SILVER-13",
+     "title": "Silver · Cobalt / 13",
+     "price": "1480.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "the-daily": {
+   "id": "gid://shopify/Product/15600683122731",
+   "oldId": "gid://shopify/Product/9751446552815",
+   "title": "The Daily",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699420491819",
+     "oldId": "gid://shopify/ProductVariant/51262433493231",
+     "sku": "DAILY-CHALK-6",
+     "title": "Chalk · Sky / 6",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420524587",
+     "oldId": "gid://shopify/ProductVariant/51262433525999",
+     "sku": "DAILY-CHALK-7",
+     "title": "Chalk · Sky / 7",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420557355",
+     "oldId": "gid://shopify/ProductVariant/51262433558767",
+     "sku": "DAILY-CHALK-8",
+     "title": "Chalk · Sky / 8",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420590123",
+     "oldId": "gid://shopify/ProductVariant/51262433591535",
+     "sku": "DAILY-CHALK-9",
+     "title": "Chalk · Sky / 9",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420622891",
+     "oldId": "gid://shopify/ProductVariant/51262433624303",
+     "sku": "DAILY-CHALK-10",
+     "title": "Chalk · Sky / 10",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420655659",
+     "oldId": "gid://shopify/ProductVariant/51262433657071",
+     "sku": "DAILY-CHALK-11",
+     "title": "Chalk · Sky / 11",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420688427",
+     "oldId": "gid://shopify/ProductVariant/51262433689839",
+     "sku": "DAILY-CHALK-12",
+     "title": "Chalk · Sky / 12",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420721195",
+     "oldId": "gid://shopify/ProductVariant/51262433722607",
+     "sku": "DAILY-CHALK-13",
+     "title": "Chalk · Sky / 13",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": false
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420753963",
+     "oldId": "gid://shopify/ProductVariant/51262433755375",
+     "sku": "DAILY-TOMATO-6",
+     "title": "Chalk · Tomato / 6",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420786731",
+     "oldId": "gid://shopify/ProductVariant/51262433788143",
+     "sku": "DAILY-TOMATO-7",
+     "title": "Chalk · Tomato / 7",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420819499",
+     "oldId": "gid://shopify/ProductVariant/51262433820911",
+     "sku": "DAILY-TOMATO-8",
+     "title": "Chalk · Tomato / 8",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420852267",
+     "oldId": "gid://shopify/ProductVariant/51262433853679",
+     "sku": "DAILY-TOMATO-9",
+     "title": "Chalk · Tomato / 9",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420885035",
+     "oldId": "gid://shopify/ProductVariant/51262433886447",
+     "sku": "DAILY-TOMATO-10",
+     "title": "Chalk · Tomato / 10",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420917803",
+     "oldId": "gid://shopify/ProductVariant/51262433919215",
+     "sku": "DAILY-TOMATO-11",
+     "title": "Chalk · Tomato / 11",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420950571",
+     "oldId": "gid://shopify/ProductVariant/51262433951983",
+     "sku": "DAILY-TOMATO-12",
+     "title": "Chalk · Tomato / 12",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699420983339",
+     "oldId": "gid://shopify/ProductVariant/51262433984751",
+     "sku": "DAILY-TOMATO-13",
+     "title": "Chalk · Tomato / 13",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": false
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421016107",
+     "oldId": "gid://shopify/ProductVariant/51262434017519",
+     "sku": "DAILY-MOSS-6",
+     "title": "Sage · Moss / 6",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421048875",
+     "oldId": "gid://shopify/ProductVariant/51262434050287",
+     "sku": "DAILY-MOSS-7",
+     "title": "Sage · Moss / 7",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421081643",
+     "oldId": "gid://shopify/ProductVariant/51262434083055",
+     "sku": "DAILY-MOSS-8",
+     "title": "Sage · Moss / 8",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421114411",
+     "oldId": "gid://shopify/ProductVariant/51262434115823",
+     "sku": "DAILY-MOSS-9",
+     "title": "Sage · Moss / 9",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421147179",
+     "oldId": "gid://shopify/ProductVariant/51262434148591",
+     "sku": "DAILY-MOSS-10",
+     "title": "Sage · Moss / 10",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421179947",
+     "oldId": "gid://shopify/ProductVariant/51262434181359",
+     "sku": "DAILY-MOSS-11",
+     "title": "Sage · Moss / 11",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421212715",
+     "oldId": "gid://shopify/ProductVariant/51262434214127",
+     "sku": "DAILY-MOSS-12",
+     "title": "Sage · Moss / 12",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421245483",
+     "oldId": "gid://shopify/ProductVariant/51262434246895",
+     "sku": "DAILY-MOSS-13",
+     "title": "Sage · Moss / 13",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": false
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421278251",
+     "oldId": "gid://shopify/ProductVariant/51262434279663",
+     "sku": "DAILY-INK-6",
+     "title": "Ink · Lilac / 6",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421311019",
+     "oldId": "gid://shopify/ProductVariant/51262434312431",
+     "sku": "DAILY-INK-7",
+     "title": "Ink · Lilac / 7",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421343787",
+     "oldId": "gid://shopify/ProductVariant/51262434345199",
+     "sku": "DAILY-INK-8",
+     "title": "Ink · Lilac / 8",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421376555",
+     "oldId": "gid://shopify/ProductVariant/51262434377967",
+     "sku": "DAILY-INK-9",
+     "title": "Ink · Lilac / 9",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421409323",
+     "oldId": "gid://shopify/ProductVariant/51262434410735",
+     "sku": "DAILY-INK-10",
+     "title": "Ink · Lilac / 10",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421442091",
+     "oldId": "gid://shopify/ProductVariant/51262434443503",
+     "sku": "DAILY-INK-11",
+     "title": "Ink · Lilac / 11",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421474859",
+     "oldId": "gid://shopify/ProductVariant/51262434476271",
+     "sku": "DAILY-INK-12",
+     "title": "Ink · Lilac / 12",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421507627",
+     "oldId": "gid://shopify/ProductVariant/51262434509039",
+     "sku": "DAILY-INK-13",
+     "title": "Ink · Lilac / 13",
+     "price": "1180.0",
+     "currency": "MAD",
+     "available": false
+    }
+   ]
+  },
+  "weekender-hi": {
+   "id": "gid://shopify/Product/15600683188267",
+   "oldId": "gid://shopify/Product/9751448813807",
+   "title": "Weekender Hi",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699421573163",
+     "oldId": "gid://shopify/ProductVariant/51262446436591",
+     "sku": "WEEKENDER-HI-INK-6",
+     "title": "Ink / 6",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421605931",
+     "oldId": "gid://shopify/ProductVariant/51262446469359",
+     "sku": "WEEKENDER-HI-INK-7",
+     "title": "Ink / 7",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421638699",
+     "oldId": "gid://shopify/ProductVariant/51262446502127",
+     "sku": "WEEKENDER-HI-INK-8",
+     "title": "Ink / 8",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421671467",
+     "oldId": "gid://shopify/ProductVariant/51262446534895",
+     "sku": "WEEKENDER-HI-INK-9",
+     "title": "Ink / 9",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421704235",
+     "oldId": "gid://shopify/ProductVariant/51262446567663",
+     "sku": "WEEKENDER-HI-INK-10",
+     "title": "Ink / 10",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421737003",
+     "oldId": "gid://shopify/ProductVariant/51262446600431",
+     "sku": "WEEKENDER-HI-INK-11",
+     "title": "Ink / 11",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421769771",
+     "oldId": "gid://shopify/ProductVariant/51262446633199",
+     "sku": "WEEKENDER-HI-INK-12",
+     "title": "Ink / 12",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699421802539",
+     "oldId": "gid://shopify/ProductVariant/51262446665967",
+     "sku": "WEEKENDER-HI-INK-13",
+     "title": "Ink / 13",
+     "price": "1080.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  },
+  "weekender": {
+   "id": "gid://shopify/Product/15600683253803",
+   "oldId": "gid://shopify/Product/9751448781039",
+   "title": "Weekender",
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68699423440939",
+     "oldId": "gid://shopify/ProductVariant/51262445912303",
+     "sku": "WEEKENDER-ECRU-6",
+     "title": "Ecru / 6",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423473707",
+     "oldId": "gid://shopify/ProductVariant/51262445945071",
+     "sku": "WEEKENDER-ECRU-7",
+     "title": "Ecru / 7",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423506475",
+     "oldId": "gid://shopify/ProductVariant/51262445977839",
+     "sku": "WEEKENDER-ECRU-8",
+     "title": "Ecru / 8",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423539243",
+     "oldId": "gid://shopify/ProductVariant/51262446010607",
+     "sku": "WEEKENDER-ECRU-9",
+     "title": "Ecru / 9",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423572011",
+     "oldId": "gid://shopify/ProductVariant/51262446043375",
+     "sku": "WEEKENDER-ECRU-10",
+     "title": "Ecru / 10",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423604779",
+     "oldId": "gid://shopify/ProductVariant/51262446076143",
+     "sku": "WEEKENDER-ECRU-11",
+     "title": "Ecru / 11",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423637547",
+     "oldId": "gid://shopify/ProductVariant/51262446108911",
+     "sku": "WEEKENDER-ECRU-12",
+     "title": "Ecru / 12",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423670315",
+     "oldId": "gid://shopify/ProductVariant/51262446141679",
+     "sku": "WEEKENDER-ECRU-13",
+     "title": "Ecru / 13",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423703083",
+     "oldId": "gid://shopify/ProductVariant/51262446174447",
+     "sku": "WEEKENDER-SAGE-6",
+     "title": "Sage / 6",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423735851",
+     "oldId": "gid://shopify/ProductVariant/51262446207215",
+     "sku": "WEEKENDER-SAGE-7",
+     "title": "Sage / 7",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423768619",
+     "oldId": "gid://shopify/ProductVariant/51262446239983",
+     "sku": "WEEKENDER-SAGE-8",
+     "title": "Sage / 8",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423801387",
+     "oldId": "gid://shopify/ProductVariant/51262446272751",
+     "sku": "WEEKENDER-SAGE-9",
+     "title": "Sage / 9",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423834155",
+     "oldId": "gid://shopify/ProductVariant/51262446305519",
+     "sku": "WEEKENDER-SAGE-10",
+     "title": "Sage / 10",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423866923",
+     "oldId": "gid://shopify/ProductVariant/51262446338287",
+     "sku": "WEEKENDER-SAGE-11",
+     "title": "Sage / 11",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423899691",
+     "oldId": "gid://shopify/ProductVariant/51262446371055",
+     "sku": "WEEKENDER-SAGE-12",
+     "title": "Sage / 12",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68699423932459",
+     "oldId": "gid://shopify/ProductVariant/51262446403823",
+     "sku": "WEEKENDER-SAGE-13",
+     "title": "Sage / 13",
+     "price": "980.0",
+     "currency": "MAD",
+     "available": true
+    }
+   ]
+  }
+ }
+}

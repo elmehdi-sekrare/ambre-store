@@ -11,10 +11,33 @@ import path from "node:path";
 import crypto from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { personalize } from "./content.mjs";
+import { shopifyEnv, API_VERSION } from "./shopify.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = path.join(ROOT, "site");
 const OUT = path.join(ROOT, "dist");
+
+// Ambre Shopify store (cart + checkout): .env / Netlify env vars + site/shopify/variants.json (scripts/shopify-variants.mjs)
+const VARIANTS = path.join(SRC, "shopify", "variants.json");
+const SHOP = fs.existsSync(VARIANTS) ? shopifyEnv(ROOT) : null;
+if (fs.existsSync(VARIANTS) && !SHOP) throw new Error("Set SHOPIFY_STORE_DOMAIN and SHOPIFY_STOREFRONT_TOKEN (.env locally, Netlify → Environment variables) or the cart can't reach the store");
+const SHOP_CONFIG = SHOP && { domain: SHOP.domain, token: SHOP.token, version: API_VERSION, country: "MA", ids: JSON.parse(fs.readFileSync(VARIANTS, "utf8")).ids };
+// The checkout button and "Buy now" of the cart code call window.ambreCheckout (scripts/shopify-browser.js) instead
+const CHECKOUT_PATCHES = [
+  { file: "toplevel-deps.", start: "let c=async e=>{try{let e=[];for(let t=0;t<sessionStorage.length;t++){let n=sessionStorage.key(t);if(n?.startsWith(`fc_cart_attributes_`)", end: "console.error(`Error during checkout:`,e)}}", to: "let c=async e=>{await window.ambreCheckout()}" },
+  { file: ".zkY_aDsT.", start: "if(d){let e={lines:r,countryCode:a},t=(await i.shopXtools?.handleTemporaryCartMutation(Xe,e))", end: "{detail:`Failed to create cart for checkout`}))}", to: "if(d){await window.ambreCheckout(r)}" },
+];
+let patched = 0;
+function patchCheckout(text, rel) {
+  for (const p of CHECKOUT_PATCHES) {
+    if (!rel.includes(p.file)) continue;
+    const i = text.indexOf(p.start), j = i < 0 ? -1 : text.indexOf(p.end, i);
+    if (i < 0 || j < 0 || text.indexOf(p.start, i + 1) >= 0) throw new Error(`Checkout code not found exactly once in ${rel}`);
+    text = text.slice(0, i) + p.to + text.slice(j + p.end.length);
+    patched++;
+  }
+  return text;
+}
 const SITE = "https://amble.framer.media";
 const HOSTS = ["framerusercontent.com", "fonts.gstatic.com", "fonts.googleapis.com", "amble-theme-dev.myshopify.com", "www.dropbox.com"];
 const BINARY = /\.(framercms|woff2?|ttf|otf|png|jpe?g|webp|avif|gif|ico|mp4|webm|mov|mp3|wasm|riv|lottie)$/i;
@@ -53,6 +76,8 @@ window.fetch=async function(i,o){let req;try{req=new Request(i,o)}catch(e){retur
  if(req.method!=="GET"&&req.method!=="HEAD")body=await req.clone().text();
  const m=await mapUrl(req.url,body);if(!m)return f(i,o);
  if(!(body&&/"query"\\s*:\\s*"(?:\\\\n|\\s)*mutation/.test(body))){const r=await f(m.to).catch(()=>null);if(r&&r.ok)return r}
+ const S=window.__ambreShopify;
+ if(S&&new URL(m.orig).host==="amble-theme-dev.myshopify.com"){const r=await f(S.endpoint,{method:"POST",headers:{"Content-Type":"application/json","X-Shopify-Storefront-Access-Token":S.token},body:S.toStore(body)});return new Response(S.fromStore(await r.text()),{status:r.status,headers:{"Content-Type":"application/json"}})}
  return f(new Request(m.orig,req));};
 if("serviceWorker" in navigator)navigator.serviceWorker.register("/_sw.js").catch(()=>{});})();</script>`;
 
@@ -99,7 +124,7 @@ function rewrite(text, isHtml) {
   text = personalize(text, isHtml ? "html" : "js");
   if (isHtml) {
     text = text.replace(/<script async src="https:\/\/events\.framer\.com\/script\?v=2"[^>]*><\/script>/, "<!-- analytics off -->");
-    text = text.replace("<head>", `<head><meta name="robots" content="noindex, nofollow">${SHIM}`);
+    text = text.replace("<head>", `<head><meta name="robots" content="noindex, nofollow">${SHIM}${SHOP_CONFIG ? '<script src="/_shopify.js"></script>' : ""}`);
   }
   return text;
 }
@@ -122,7 +147,11 @@ for (const j of jobs) {
   const dest = path.join(OUT, j.rel);
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   if (j.bin || !/html|javascript|css|json|svg|xml|text\/plain/.test(j.ct || "")) fs.copyFileSync(j.src, dest);
-  else fs.writeFileSync(dest, rewrite(fs.readFileSync(j.src, "utf8"), false));
+  else {
+    let text = rewrite(fs.readFileSync(j.src, "utf8"), false);
+    if (SHOP_CONFIG && j.rel.endsWith(".mjs")) text = patchCheckout(text, j.rel);
+    fs.writeFileSync(dest, text);
+  }
   n++;
 }
 // pages: site/pages/<route>.html → dist/<route>/index.html (Netlify pretty URLs), /404 → dist/404.html
@@ -142,12 +171,18 @@ for (const [src, route] of pages) {
   fs.writeFileSync(dest, html);
 }
 fs.writeFileSync(path.join(OUT, "_sw.js"), SW);
+if (SHOP_CONFIG) {
+  if (patched !== CHECKOUT_PATCHES.length) throw new Error(`Checkout patched in ${patched}/${CHECKOUT_PATCHES.length} files`);
+  const browser = fs.readFileSync(path.join(ROOT, "scripts", "shopify-browser.js"), "utf8");
+  fs.writeFileSync(path.join(OUT, "_shopify.js"), browser.replace("__AMBRE_SHOPIFY__", JSON.stringify(SHOP_CONFIG)));
+}
 fs.mkdirSync(path.join(OUT, "_local"), { recursive: true });
 fs.writeFileSync(path.join(OUT, "_local", "editorbar-stub.mjs"), "export const createEditorBar = () => () => null;\n");
 fs.writeFileSync(path.join(OUT, "robots.txt"), "User-agent: *\nDisallow: /\n");
 fs.writeFileSync(path.join(OUT, "_headers"), [
   "/*", "  X-Robots-Tag: noindex, nofollow", "",
   "/_sw.js", "  Cache-Control: no-cache", "  Content-Type: text/javascript; charset=utf-8", "",
+  "/_shopify.js", "  Cache-Control: no-cache", "  Content-Type: text/javascript; charset=utf-8", "",
   "/_x/framerusercontent.com/sites/*", "  Access-Control-Allow-Origin: *", "",
 ].join("\n"));
 console.log(`dist/: ${pages.length} pages, ${n} assets, ${mapped} literal URLs mapped to static files`);
