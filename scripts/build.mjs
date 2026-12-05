@@ -1,4 +1,4 @@
-// Static build:  node scripts/build.mjs  →  dist/  (used by Netlify, see netlify.toml)
+// Static build:  node scripts/build.mjs  →  dist/  (used by Cloudflare, see wrangler.toml)
 //
 // Static hosts ignore "?query", so every stored request gets its own file name:
 //   https://<host>/<path>?<query>  (+ POST body)  →  /_x/<host>/<path>__<sha1(query + sha1(body))>.<ext>
@@ -17,10 +17,10 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = path.join(ROOT, "site");
 const OUT = path.join(ROOT, "dist");
 
-// Ambre Shopify store (cart + checkout): .env / Netlify env vars + site/shopify/variants.json (scripts/shopify-variants.mjs)
+// Ambre Shopify store (cart + checkout): .env / Cloudflare build variables + site/shopify/variants.json (scripts/shopify-variants.mjs)
 const VARIANTS = path.join(SRC, "shopify", "variants.json");
 const SHOP = fs.existsSync(VARIANTS) ? shopifyEnv(ROOT) : null;
-if (fs.existsSync(VARIANTS) && !SHOP) throw new Error("Set SHOPIFY_STORE_DOMAIN and SHOPIFY_STOREFRONT_TOKEN (.env locally, Netlify → Environment variables) or the cart can't reach the store");
+if (fs.existsSync(VARIANTS) && !SHOP) throw new Error("Set SHOPIFY_STORE_DOMAIN and SHOPIFY_STOREFRONT_TOKEN (.env locally, Cloudflare → Settings → Build → Variables and secrets) or the cart can't reach the store");
 const SHOP_CONFIG = SHOP && { domain: SHOP.domain, token: SHOP.token, version: API_VERSION, country: "MA", ids: JSON.parse(fs.readFileSync(VARIANTS, "utf8")).ids };
 // The checkout button and "Buy now" of the cart code call window.ambreCheckout (scripts/shopify-browser.js) instead
 const CHECKOUT_PATCHES = [
@@ -154,7 +154,7 @@ for (const j of jobs) {
   }
   n++;
 }
-// pages: site/pages/<route>.html → dist/<route>/index.html (Netlify pretty URLs), /404 → dist/404.html
+// pages: site/pages/<route>.html → dist/<route>/index.html (pretty URLs), /404 → dist/404.html
 const pages = [];
 const walk = (d, pre) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { if (f.isDirectory()) walk(path.join(d, f.name), pre + "/" + f.name); else if (f.name.endsWith(".html")) pages.push([path.join(d, f.name), pre + "/" + f.name.slice(0, -5)]); } };
 walk(path.join(SRC, "pages"), "");

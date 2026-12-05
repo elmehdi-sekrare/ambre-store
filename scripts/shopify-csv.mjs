@@ -2,7 +2,7 @@
 //
 // Writes shopify-products.csv (Shopify's product import format) for the 25 shoes that have a page on the
 // site. Titles, options, SKUs and stock come from the stored Shopify product list; descriptions come from
-// each product page; image URLs are the live site's own copies (dist/ paths on ambre-ecom-store.netlify.app).
+// each product page; image URLs are the live site's own copies (dist/ paths on the live site: AMBRE_SITE_URL, default the first deploy).
 // Prices are stored in USD: they are converted to MAD with --rate (default 10) and rounded to 10 MAD.
 import fs from "node:fs";
 import path from "node:path";
@@ -11,7 +11,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = path.join(ROOT, "site");
 const DIST = path.join(ROOT, "dist");
-const LIVE = "https://ambre-ecom-store.netlify.app";
+const LIVE = (process.env.AMBRE_SITE_URL || "https://ambre-ecom-store.netlify.app").replace(/\/$/, "");
 const VENDOR = "Ambre";
 const rateArg = process.argv.indexOf("--rate");
 const RATE = rateArg > 0 ? Number(process.argv[rateArg + 1]) : 10;

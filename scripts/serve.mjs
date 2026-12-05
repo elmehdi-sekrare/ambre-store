@@ -1,5 +1,5 @@
 // Local preview of the build:  node scripts/serve.mjs [port=5300] [dir=dist]
-// Serves dist/ the way Netlify does: ignores ?query, decodes the path, /x → x/index.html,
+// Serves dist/ the way the host (Cloudflare static assets) does: ignores ?query, decodes the path, /x → x/index.html,
 // unknown → 404.html, content type from the extension, no POST (405).
 import http from "node:http";
 import fs from "node:fs";

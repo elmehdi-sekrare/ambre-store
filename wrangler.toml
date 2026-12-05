@@ -1,0 +1,16 @@
+# Cloudflare Workers (static assets only, no Worker script). `npx wrangler deploy` runs the build first
+# ([build] below), then uploads dist/. dist/_headers (written by scripts/build.mjs) sets the response headers.
+# The build needs SHOPIFY_STORE_DOMAIN + SHOPIFY_STOREFRONT_TOKEN: Workers & Pages → ambre-store → Settings →
+# Build → Variables and secrets (plain text: the Storefront token is public and ends up in /_shopify.js).
+name = "ambre-store"
+compatibility_date = "2026-11-01"
+
+[build]
+command = "node scripts/build.mjs"
+
+[assets]
+directory = "./dist"
+# /shoes/the-daily → /shoes/the-daily/ (dist/shoes/the-daily/index.html)
+html_handling = "auto-trailing-slash"
+# unknown paths get dist/404.html with a 404 status
+not_found_handling = "404-page"

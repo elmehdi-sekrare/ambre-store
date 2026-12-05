@@ -1,5 +1,5 @@
 // Shared Shopify settings for the scripts and the build.
-// SHOPIFY_STORE_DOMAIN + SHOPIFY_STOREFRONT_TOKEN come from the environment (Netlify) or from .env (local).
+// SHOPIFY_STORE_DOMAIN + SHOPIFY_STOREFRONT_TOKEN come from the environment (Cloudflare build variables) or from .env (local).
 // The Storefront token is a public token (it is meant to be used in the browser), .env just keeps it out of git.
 import fs from "node:fs";
 import path from "node:path";
